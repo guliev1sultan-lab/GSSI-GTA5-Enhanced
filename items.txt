@@ -1,0 +1,1128 @@
+# Item catalog shared by the mod (embedded) and tools/make_icons.py.
+# id|category|rarity|price|emoji|icon background|use|name en|name ru
+# category: e = everyday, g = gang, r = RP (usable). rarity: c common, u uncommon, r rare, e epic, l legendary.
+# use: RP action key (see Items/RpActions.cs); empty = not usable.
+phone_old|e|c|40|📱|||Old phone|Старый телефон
+smartphone|e|u|220|📱|#2E3A59||Smartphone|Смартфон
+phone_cracked|e|c|25|📱|#5A2E2E||Cracked phone|Телефон с трещиной
+pager|e|u|60|📟|||Pager|Пейджер
+tablet|e|r|350|📲|||Tablet|Планшет
+laptop|e|r|600|💻|||Laptop|Ноутбук
+headphones|e|u|90|🎧|||Headphones|Наушники
+earbuds|e|u|120|🎧|#1F3B4D||Wireless earbuds|Беспроводные наушники
+pocket_radio|e|c|35|📻|||Pocket radio|Карманное радио
+music_cd|e|c|8|💿|||Music CD|Музыкальный диск
+dvd_movie|e|c|10|📀|||DVD movie|DVD с фильмом
+floppy|e|u|15|💾|||Floppy disk|Дискета
+charger|e|c|12|🔌|||Charger|Зарядка
+battery|e|c|5|🔋|||Battery|Батарейка
+pocket_flashlight|e|c|18|🔦|||Pocket flashlight|Карманный фонарик
+disposable_camera|e|c|20|📷|||Disposable camera|Одноразовый фотоаппарат
+watch_cheap|e|c|30|⌚|||Cheap watch|Дешёвые часы
+watch_gold|e|e|1500|⌚|#6B5313||Gold watch|Золотые часы
+watch_luxury|e|l|6500|⌚|#3D2A5C||Luxury watch|Элитные часы
+coin_purse|e|c|25|👛|||Coin purse|Кошелёк
+leather_wallet|e|u|80|👛|#4A3423||Leather wallet|Кожаный бумажник
+handbag|e|u|120|👜|||Handbag|Сумочка
+designer_bag|e|e|2200|👜|#5C2A4A||Designer bag|Брендовая сумка
+backpack|e|c|35|🎒|||Backpack|Рюкзак
+briefcase|e|u|150|💼|||Briefcase|Портфель
+suitcase|e|u|110|🧳|||Suitcase|Чемодан
+shopping_bags|e|c|30|🛍️|||Shopping bags|Пакеты с покупками
+house_keys|e|c|10|🔑|||House keys|Ключи от дома
+antique_key|e|r|300|🗝️|||Antique key|Старинный ключ
+car_keys|e|u|70|🔑|#2C3E50||Car keys|Ключи от машины
+hair_pick|e|c|3|🪮|||Comb|Расчёска
+hairbrush|e|c|6|🪮|#4A2E2E||Hairbrush|Щётка для волос
+toothbrush|e|c|2|🪥|||Toothbrush|Зубная щётка
+lipstick|e|c|15|💄|||Lipstick|Помада
+perfume|e|u|140|🧴|#4A2E4A||Perfume|Духи
+pocket_mirror|e|c|6|🪞|||Pocket mirror|Карманное зеркальце
+nail_polish|e|c|7|💅|||Nail polish|Лак для ногтей
+sunglasses|e|c|25|🕶️|||Sunglasses|Солнцезащитные очки
+glasses|e|c|30|👓|||Glasses|Очки
+designer_shades|e|r|450|🕶️|#6B5313||Designer shades|Дизайнерские очки
+baseball_cap|e|c|15|🧢|||Baseball cap|Бейсболка
+sun_hat|e|c|20|👒|||Sun hat|Шляпа
+top_hat|e|r|220|🎩|||Top hat|Цилиндр
+scarf|e|c|18|🧣|||Scarf|Шарф
+gloves|e|c|14|🧤|||Gloves|Перчатки
+tshirt|e|c|12|👕|||T-shirt|Футболка
+jeans|e|c|30|👖|||Jeans|Джинсы
+dress|e|u|80|👗|||Dress|Платье
+sneakers|e|u|95|👟|||Sneakers|Кроссовки
+limited_sneakers|e|e|1800|👟|#5C3A13||Limited sneakers|Лимитированные кроссовки
+high_heels|e|u|70|👠|||High heels|Туфли на каблуке
+hiking_boots|e|c|45|🥾|||Hiking boots|Ботинки
+necktie|e|c|10|👔|||Tie|Галстук
+silver_ring|e|u|160|💍|||Silver ring|Серебряное кольцо
+diamond_ring|e|l|8000|💍|#2E4A5C||Diamond ring|Кольцо с бриллиантом
+bead_necklace|e|c|12|📿|||Bead necklace|Бусы
+earrings|e|u|140|💎|#3D3D5C||Earrings|Серьги
+loose_diamond|e|l|9500|💎|||Loose diamond|Бриллиант
+gemstone|e|e|2500|💎|#2E5C3A||Gemstone|Драгоценный камень
+toy_crown|e|c|9|👑|||Toy crown|Игрушечная корона
+sports_medal|e|u|50|🏅|||Sports medal|Спортивная медаль
+small_trophy|e|r|260|🏆|||Small trophy|Кубок
+gold_medal|e|r|400|🥇|||Gold medal|Золотая медаль
+old_coin|e|u|60|🪙|||Old coin|Старая монета
+rare_coin|e|e|1900|🪙|#5C4A13||Rare coin|Редкая монета
+few_bucks|e|c|20|💵|||A few bucks|Пара долларов
+cash_roll|e|u|250|💵|#1F4A2E||Roll of cash|Пачка денег
+credit_card|e|u|5|💳|||Credit card|Кредитка
+id_card|e|c|5|🪪|||ID card|Удостоверение личности
+lottery_ticket|e|c|2|🎟️|||Lottery ticket|Лотерейный билет
+winning_ticket|e|l|5000|🎟️|#6B5313||Winning lottery ticket|Выигрышный лотерейный билет
+movie_ticket|e|c|3|🎫|||Movie ticket|Билет в кино
+envelope|e|c|2|✉️|||Envelope|Конверт
+love_letter|e|u|5|💌|||Love letter|Любовное письмо
+small_package|e|u|75|📦|||Small package|Посылка
+notebook|e|c|4|📓|||Notebook|Блокнот
+diary|e|u|25|📔|||Diary|Дневник
+paperback|e|c|8|📕|||Paperback|Книга в мягкой обложке
+first_edition|e|r|700|📚|||First edition|Первое издание
+magazine|e|c|4|📰|||Magazine|Журнал
+newspaper|e|c|1|🗞️|||Newspaper|Газета
+pen|e|c|2|🖊️|||Pen|Ручка
+crayons|e|c|3|🖍️|||Crayons|Мелки
+scissors|e|c|5|✂️|||Scissors|Ножницы
+abacus|e|u|25|🧮|||Abacus|Счёты
+documents|e|c|6|📋|||Documents|Документы
+postage_stamps|e|u|40|📮|||Postage stamps|Почтовые марки
+lighter|e|c|5|🔥|#3A2A1F||Lighter|Зажигалка
+candle|e|c|4|🕯️|||Candle|Свеча
+light_bulb|e|c|3|💡|||Light bulb|Лампочка
+vhs_tape|e|c|6|📼|||VHS tape|Видеокассета
+mixtape|e|u|30|📼|#4A1F3A||Mixtape|Микстейп
+joystick|e|u|45|🕹️|||Joystick|Джойстик
+gamepad|e|u|60|🎮|||Gamepad|Геймпад
+handheld_console|e|r|300|🎮|#1F3A4A||Handheld console|Портативная приставка
+dice|e|c|3|🎲|||Dice|Игральные кости
+deck_of_cards|e|c|4|🃏|||Deck of cards|Колода карт
+chess_piece|e|c|5|♟️|||Chess piece|Шахматная фигура
+puzzle_piece|e|c|1|🧩|||Puzzle piece|Кусочек пазла
+teddy_bear|e|c|12|🧸|||Teddy bear|Плюшевый мишка
+yo_yo|e|c|3|🪀|||Yo-yo|Йо-йо
+kite|e|c|15|🪁|||Kite|Воздушный змей
+balloon|e|c|1|🎈|||Balloon|Воздушный шарик
+nesting_doll|e|u|40|🪆|||Nesting doll|Матрёшка
+toy_car|e|c|8|🚗|||Toy car|Игрушечная машинка
+rubber_duck|e|c|2|🦆|||Rubber duck|Резиновая уточка
+frisbee|e|c|6|🥏|||Frisbee|Фрисби
+football|e|c|15|⚽|||Football|Футбольный мяч
+basketball|e|c|18|🏀|||Basketball|Баскетбольный мяч
+tennis_ball|e|c|2|🎾|||Tennis ball|Теннисный мяч
+baseball|e|c|6|⚾|||Baseball|Бейсбольный мяч
+golf_ball|e|c|3|⛳|||Golf ball|Мяч для гольфа
+skateboard|e|u|70|🛹|||Skateboard|Скейтборд
+roller_skates|e|u|60|🛼|||Roller skates|Ролики
+boxing_gloves|e|u|55|🥊|||Boxing gloves|Боксёрские перчатки
+toy_trumpet|e|c|10|🎺|||Toy trumpet|Игрушечная труба
+harmonica|e|u|25|🎵|||Harmonica|Губная гармошка
+microphone|e|u|80|🎤|||Microphone|Микрофон
+vinyl_record|e|u|45|🎶|||Vinyl record|Виниловая пластинка
+rare_vinyl|e|e|1200|🎶|#3D1F5C||Rare vinyl|Редкая пластинка
+paint_brush|e|c|4|🖌️|||Paint brush|Кисть
+paint_palette|e|c|10|🎨|||Paint palette|Палитра
+small_painting|e|r|500|🖼️|||Small painting|Небольшая картина
+stolen_artwork|e|l|12000|🖼️|#5C1F1F||Stolen artwork|Украденная картина
+statuette|e|r|380|🗿|||Statuette|Статуэтка
+antique_vase|e|e|2600|🏺|||Antique vase|Антикварная ваза
+hourglass|e|u|35|⏳|||Hourglass|Песочные часы
+alarm_clock|e|c|12|⏰|||Alarm clock|Будильник
+compass|e|u|30|🧭|||Compass|Компас
+magnifying_glass|e|c|8|🔍|||Magnifying glass|Лупа
+mini_telescope|e|r|280|🔭|||Mini telescope|Мини-телескоп
+microscope|e|r|420|🔬|||Microscope|Микроскоп
+thermometer|e|c|4|🌡️|||Thermometer|Градусник
+empty_syringe|e|c|1|💉|||Empty syringe|Пустой шприц
+band_aid|e|c|1|🩹|||Band-aid|Пластырь
+vitamins|e|c|6|💊|||Vitamins|Витамины
+stethoscope|e|u|90|🩺|||Stethoscope|Стетоскоп
+gold_tooth|e|r|350|🦷|#6B5313||Gold tooth|Золотой зуб
+dog_bone|e|c|2|🦴|||Dog bone|Косточка для собаки
+umbrella|e|c|12|☂️|||Umbrella|Зонт
+soap|e|c|2|🧼|||Soap|Мыло
+hand_broom|e|c|5|🧹|||Hand broom|Веник
+bucket|e|c|4|🪣|||Bucket|Ведро
+basket|e|c|6|🧺|||Basket|Корзинка
+sewing_kit|e|c|4|🧵|||Sewing kit|Набор для шитья
+small_hammer|e|c|10|🔨|||Small hammer|Молоток
+wrench|e|c|12|🔧|||Wrench|Гаечный ключ
+screwdriver|e|c|6|🪛|||Screwdriver|Отвёртка
+magnet|e|c|3|🧲|||Magnet|Магнит
+chain|e|c|9|⛓️|||Chain|Цепь
+padlock|e|c|7|🔒|||Padlock|Навесной замок
+toolbox|e|u|85|🧰|||Toolbox|Ящик с инструментами
+step_ladder|e|c|25|🪜|||Step ladder|Стремянка
+firewood|e|c|3|🪵|||Firewood|Дрова
+seashell|e|c|2|🐚|||Seashell|Ракушка
+rose|e|c|5|🌹|||Rose|Роза
+bouquet|e|u|35|💐|||Bouquet|Букет
+potted_plant|e|c|15|🪴|||Potted plant|Растение в горшке
+four_leaf_clover|e|e|777|🍀|#1F4A2E||Four-leaf clover|Четырёхлистный клевер
+nazar|e|u|30|🧿|||Evil eye charm|Оберег от сглаза
+crystal_ball|e|r|320|🔮|||Crystal ball|Хрустальный шар
+tarot_cards|e|u|40|🎴|||Tarot cards|Карты Таро
+hamsa|e|u|45|🪬|||Hamsa amulet|Амулет хамса
+fortune_cookie|e|c|1|🥠|||Fortune cookie|Печенье с предсказанием
+gift_box|e|u|60|🎁|||Gift box|Подарочная коробка
+party_popper|e|c|2|🎉|||Party popper|Хлопушка
+firecracker|e|c|4|🧨|||Firecracker|Петарда
+sparkler|e|c|2|🎇|||Sparkler|Бенгальский огонь
+city_map|e|c|3|🗺️|||City map|Карта города
+snow_globe|e|u|25|🌐|||Snow globe|Снежный шар
+toy_robot|e|u|35|🤖|||Toy robot|Игрушечный робот
+alien_figurine|e|r|250|👽|||Alien figurine|Фигурка инопланетянина
+meteorite|e|e|3000|☄️|#2E1F4A||Meteorite|Метеорит
+ufo_model|e|r|280|🛸|||UFO model|Модель НЛО
+piggy_bank|e|u|40|🐷|||Piggy bank|Копилка
+gold_bar|e|l|15000|🧈|#6B5313||Gold bar|Золотой слиток
+fidget_spinner|e|c|5|🌀|||Fidget spinner|Спиннер
+pacifier|e|c|2|🍼|||Baby bottle|Детская бутылочка
+dog_collar|e|c|8|🐕|||Dog leash|Поводок
+fishing_lure|e|c|6|🐟|||Fishing lure|Блесна
+bus_pass|e|c|3|🚌|||Bus pass|Проездной
+parking_ticket|e|c|1|🅿️|||Parking ticket|Штраф за парковку
+traffic_cone|e|c|4|🚧|||Mini traffic cone|Мини-конус
+sim_card|e|c|5|📶|||SIM card|SIM-карта
+pocket_knife_dull|e|c|9|🔪|#3A3A3A||Butter knife|Столовый нож
+bottle_cap|e|c|1|🧢|#4A1F1F||Bottle cap collection|Коллекция крышек
+souvenir_magnet|e|c|4|🗽|||Souvenir figurine|Сувенирная фигурка
+vinewood_star|e|r|500|⭐|#6B5313||Vinewood star replica|Копия звезды Vinewood
+movie_script|e|r|350|🎬|||Movie script|Сценарий фильма
+autograph|e|e|2000|✍️|#3D2A5C||Celebrity autograph|Автограф знаменитости
+vip_pass|e|r|450|🎫|#6B5313||VIP pass|VIP-пропуск
+casino_chip|e|u|100|🎰|||Casino chip|Фишка казино
+golden_chip|e|e|2500|🎰|#6B5313||Golden casino chip|Золотая фишка казино
+bowling_pin|e|c|5|🎳|||Bowling pin|Кегля
+dart|e|c|2|🎯|||Darts|Дротики
+mask_party|e|c|12|🎭|||Party mask|Карнавальная маска
+clown_nose|e|c|1|🤡|||Clown nose|Клоунский нос
+ghost_costume|e|c|10|👻|||Ghost costume|Костюм привидения
+pumpkin|e|c|4|🎃|||Pumpkin|Тыква
+christmas_ornament|e|c|3|🎄|||Christmas ornament|Ёлочная игрушка
+# ---------------------------------------------------------------- gang items
+patch_families|g|u|60|🏵️|#2DB84A||Families patch|Нашивка Families
+patch_ballas|g|u|60|🏵️|#9B3FD1||Ballas patch|Нашивка Ballas
+patch_vagos|g|u|60|🏵️|#F2C511||Vagos patch|Нашивка Vagos
+patch_aztecas|g|u|60|🏵️|#1FC3D6||Aztecas patch|Нашивка Aztecas
+patch_marabunta|g|u|60|🏵️|#2F64E8||Marabunta patch|Нашивка Marabunta
+patch_lost|g|u|80|🏵️|#A6A6A6||Lost MC patch|Нашивка Lost MC
+patch_kkangpae|g|u|60|🏵️|#D8312E||Kkangpae patch|Нашивка Kkangpae
+patch_oneil|g|u|60|🏵️|#8B5A2B||O'Neil patch|Нашивка O'Neil
+patch_madrazo|g|r|150|🏵️|#F07A1A||Madrazo cartel patch|Нашивка картеля Мадрасо
+patch_cult|g|u|60|🏵️|#E84393||Altruist sigil|Знак альтруистов
+bandana_green|g|c|15|🧣|#2DB84A||Green bandana|Зелёная бандана
+bandana_purple|g|c|15|🧣|#9B3FD1||Purple bandana|Фиолетовая бандана
+bandana_yellow|g|c|15|🧣|#F2C511||Yellow bandana|Жёлтая бандана
+bandana_blue|g|c|15|🧣|#2F64E8||Blue bandana|Синяя бандана
+bandana_red|g|c|15|🧣|#D8312E||Red bandana|Красная бандана
+bandana_black|g|c|15|🧣|#222222||Black bandana|Чёрная бандана
+weed_bag|g|u|80|🌿|||Bag of weed|Пакетик травы
+weed_brick|g|r|900|🌿|#1F4A2E||Brick of weed|Брикет травы
+coke_baggie|g|r|300|❄️|||Coke baggie|Пакетик кокаина
+coke_brick|g|e|4000|🧱|#DDDDDD||Coke brick|Брикет кокаина
+meth_bag|g|r|250|💎|#1F6B7A|meth|Meth bag|Пакетик мета
+meth_crystal|g|e|1500|🔷|||Blue crystal|Голубой кристалл
+heroin|g|r|350|💉|#4A1F1F||Heroin|Героин
+ecstasy|g|u|60|💊|#E84393|ecstasy|Ecstasy pills|Таблетки экстази
+lean|g|u|70|🥤|#5C2A7A||Lean|Лин
+crack|g|u|40|🪨|#3A3A3A||Crack rock|Крэк
+gold_chain|g|r|900|⛓️|#6B5313||Gold chain|Золотая цепь
+gold_grill|g|r|1100|😬|#6B5313||Gold grill|Золотой грилз
+pinky_ring|g|r|700|💍|#6B5313||Pinky ring|Перстень
+gang_medallion|g|e|2400|🏅|#6B5313||Gang medallion|Медальон банды
+iced_out_chain|g|l|12000|💎|#6B5313||Iced-out chain|Цепь с бриллиантами
+spray_paint|g|c|8|🎨|#3A3A3A||Spray paint|Баллончик краски
+burner_phone|g|c|30|📱|#222222||Burner phone|Одноразовый телефон
+brass_knuckles|g|u|45|👊|||Brass knuckles|Кастет
+gang_ledger|g|r|400|📒|||Gang ledger|Бухгалтерия банды
+stash_key|g|r|350|🗝️|#5C1F1F||Stash key|Ключ от тайника
+dope_scale|g|u|70|⚖️|||Scale|Весы
+drug_money|g|e|3000|💰|||Drug money|Наркоденьги
+stolen_plates|g|u|50|🚘|||Stolen plates|Краденые номера
+tattoo_stencil|g|u|30|🖋️|||Tattoo stencil|Трафарет для тату
+gang_flag|g|u|25|🚩|||Gang colors flag|Флаг банды
+hydraulics_part|g|r|600|🔩|#6B5313||Lowrider hydraulics part|Деталь гидравлики лоурайдера
+biker_cut|g|r|500|🦺|#3A3A3A||Lost MC cut|Жилет Lost MC
+moonshine|g|u|60|🍶|||Moonshine jug|Бутыль самогона
+altruist_robe|g|u|90|🥼|#E84393||Altruist robe|Роба альтруистов
+snake_idol|g|e|2800|🐍|#6B5313||Cartel snake idol|Змеиный идол картеля
+leader_ring|g|l|15000|💍|#7A1F1F||Gang leader's ring|Перстень главаря
+turf_map|g|r|450|🗺️|#5C1F1F||Turf map|Карта территорий банд
+police_wiretap|g|r|500|🎙️|||Police wiretap|Полицейский жучок
+snitch_list|g|e|2000|📜|||Snitch list|Список стукачей
+# ---------------------------------------------------------------- RP items (usable)
+cigarettes|r|c|8|🚬||smoke|Pack of cigarettes|Пачка сигарет
+cigar|r|u|40|🚬|#4A3423|smoke|Cigar|Сигара
+joint|r|u|30|🚬|#1F4A2E|smoke_pot|Joint|Косяк
+coffee|r|c|4|☕||coffee|Coffee|Кофе
+beer|r|c|5|🍺||drink|Beer|Пиво
+whiskey|r|u|35|🥃||drink|Whiskey|Виски
+wine|r|u|25|🍷||drink|Wine|Вино
+champagne|r|r|150|🍾||drink|Champagne|Шампанское
+cocktail|r|u|20|🍸||drink|Cocktail|Коктейль
+soda|r|c|2|🥤||soda|eCola|Газировка eCola
+energy_drink|r|c|3|🧃||energy|Energy drink|Энергетик
+water_bottle|r|c|1|💧||soda@prop_ld_flow_bottle|Bottle of water|Бутылка воды
+burger|r|c|6|🍔||eat|Burger|Бургер
+hot_dog|r|c|4|🌭||eat@prop_cs_hotdog_01|Hot dog|Хот-дог
+pizza_slice|r|c|5|🍕||eat|Pizza slice|Кусок пиццы
+donut|r|c|2|🍩||eat@prop_donut_02|Donut|Пончик
+taco|r|c|4|🌮||eat@prop_taco_01|Taco|Тако
+sandwich|r|c|4|🥪||eat@prop_sandwich_01|Sandwich|Сэндвич
+chocolate_bar|r|c|2|🍫||snack@prop_choc_ego|Chocolate bar|Шоколадка
+fries|r|c|3|🍟||eat|Fries|Картошка фри
+apple|r|c|1|🍎||eat|Apple|Яблоко
+banana|r|c|1|🍌||eat|Banana|Банан
+burrito|r|c|5|🌯||eat|Burrito|Буррито
+ice_cream|r|c|3|🍦||eat|Ice cream|Мороженое
+bandage|r|c|15|🩹|#5C1F1F|bandage|Bandage|Бинт
+first_aid_kit|r|u|120|⛑️||medkit|First aid kit|Аптечка
+painkillers|r|c|10|💊|#DDDDDD|painkiller|Painkillers|Обезболивающее
+coke_line|r|r|250|❄️|#222222|coke|Line of coke|Дорожка кокаина
+weed_brownie|r|u|40|🧁||edible|Weed brownie|Кекс с травкой
+magic_mushroom|r|r|120|🍄||shroom|Magic mushroom|Волшебный гриб
+guitar|r|r|500|🎸||guitar|Guitar|Гитара
+bongos|r|u|150|🥁||music|Bongos|Бонги
+camera|r|u|250|📸||camera|Camera|Фотоаппарат
+binoculars|r|u|120|🔭|#1F3A4A|binoculars|Binoculars|Бинокль
+tourist_map|r|c|3|🗺️|#1F3A4A|map|Tourist map|Туристическая карта
+clipboard|r|c|5|📋|#3A3A3A|clipboard|Clipboard|Планшет с бумагами
+smartphone_call|r|u|200|📞||phone|Phone for calls|Телефон для звонков
+selfie_stick|r|u|60|🤳||selfie|Selfie stick|Палка для селфи
+fishing_rod|r|u|90|🎣||fishing|Fishing rod|Удочка
+yoga_mat|r|c|30|🧘||yoga|Yoga mat|Коврик для йоги
+dumbbells|r|u|80|🏋️||weights|Dumbbells|Гантели
+hammer|r|c|15|🔨|#4A3423|hammer|Hammer|Молоток плотника
+jackhammer|r|u|150|🛠️||drill|Jackhammer|Отбойный молоток
+broom|r|c|10|🧹|#3A3A3A|broom|Broom|Метла
+leaf_blower|r|u|120|🍃||leafblower|Leaf blower|Воздуходувка
+flashlight|r|c|25|🔦|#1F3A4A|torch|Flashlight|Фонарь
+golf_club|r|u|200|⛳|#1F4A2E|golf|Golf club|Клюшка для гольфа
+tennis_racket|r|u|90|🎾|#1F3A4A|tennis|Tennis racket|Теннисная ракетка
+welding_torch|r|r|300|🔥|#1F2E5C|welding|Welding torch|Сварочная горелка
+boombox|r|u|140|📻|#4A1F3A|party|Boombox|Бумбокс
+# ---------------------------------------------------------------- everyday, set 2
+smartwatch|e|u|180|⌚|#1F3A4A||Smartwatch|Смарт-часы
+fitness_band|e|c|40|⌚|#1F4A2E||Fitness band|Фитнес-браслет
+power_bank|e|c|25|🔋|#2C3E50||Power bank|Пауэрбанк
+usb_drive|e|c|10|💾|#3A3A3A||USB drive|Флешка
+sd_card|e|c|8|💾|#5C1F1F||Memory card|Карта памяти
+webcam|e|c|30|📷|#222222||Webcam|Веб-камера
+dashcam|e|u|70|📹|||Dashcam|Видеорегистратор
+walkie_talkie|e|u|60|📻|#1F3A4A||Walkie-talkie|Рация
+old_mp3|e|c|20|🎵|#3A3A3A||Old MP3 player|Старый MP3-плеер
+earpiece|e|c|15|🎧|#222222||Bluetooth earpiece|Гарнитура
+remote_control|e|c|6|🎛️|||TV remote|Пульт от телевизора
+pocket_calculator|e|c|8|🔢|||Pocket calculator|Калькулятор
+gps_unit|e|u|90|🛰️|||GPS unit|GPS-навигатор
+mini_drone|e|r|400|🚁|||Mini drone|Мини-дрон
+vr_headset|e|r|450|🥽|||VR headset|VR-шлем
+ebook_reader|e|u|110|📖|#1F3A4A||E-book reader|Электронная книга
+satellite_phone|e|r|380|📡|||Satellite phone|Спутниковый телефон
+label_maker|e|c|12|🏷️|#3A3A3A||Label maker|Принтер этикеток
+laser_pointer|e|c|6|🔴|||Laser pointer|Лазерная указка
+game_cartridge|e|u|45|👾|||Game cartridge|Игровой картридж
+lifeinvader_badge|e|u|25|📘|||Lifeinvader badge|Бейдж Lifeinvader
+impotent_rage_comic|e|u|30|💥|||Impotent Rage comic|Комикс «Импотентная ярость»
+impotent_rage_figure|e|r|300|🦸|#5C1F1F||Impotent Rage figurine|Фигурка «Импотентная ярость»
+space_monkey_cart|e|u|40|🐒|||Space Monkey cartridge|Картридж «Space Monkey»
+princess_robot_figure|e|r|280|🤖|#E84393||Princess Robot Bubblegum figure|Фигурка Princess Robot Bubblegum
+space_ranger_toy|e|u|50|🚀|#1F3A6B||Republican Space Ranger toy|Игрушка «Республиканский космический рейнджер»
+epsilon_robe|e|u|120|👘|#1F3A6B||Epsilon robe|Роба Эпсилона
+epsilon_tract|e|c|10|📘|#1F3A6B||Epsilon Program tract|Брошюра «Программы Эпсилон»
+kifflom_pin|e|c|5|🔵|||Kifflom pin|Значок «Кифлом!»
+fame_or_shame_ticket|e|u|40|🎟️|#5C1F5C||Fame or Shame ticket|Билет на «Слава или позор»
+righteous_slaughter|e|u|45|🎮|#5C1F1F||Righteous Slaughter game|Игра «Righteous Slaughter»
+maze_bank_card|e|u|10|💳|#5C1F1F||Maze Bank card|Карта Maze Bank
+fleeca_card|e|c|5|💳|#1F4A2E||Fleeca card|Карта Fleeca
+liberty_snowglobe|e|r|220|🗽|#1F3A6B||Liberty City snow globe|Снежный шар Либерти-Сити
+vinewood_postcard|e|c|2|🏞️|||Vinewood postcard|Открытка с Vinewood
+weazel_press_pass|e|r|200|📺|||Weazel News press pass|Пропуск прессы Weazel News
+pisswasser_cap|e|c|15|🧢|#D4A017||Pißwasser cap|Кепка Pißwasser
+sprunk_keychain|e|c|4|🔑|#2DB84A||Sprunk keychain|Брелок Sprunk
+ecola_tin|e|u|35|🥤|#D8312E||eCola collector tin|Коллекционная банка eCola
+burger_shot_toy|e|c|3|🧸|#F07A1A||Burger Shot kids toy|Игрушка из детского меню Burger Shot
+cluckin_bell_hat|e|c|2|🐔|||Cluckin' Bell paper hat|Бумажная шапка Cluckin' Bell
+up_n_atom_badge|e|c|3|⚛️|||Up-n-Atom badge|Значок Up-n-Atom
+tequilala_coaster|e|c|1|🍹|||Tequi-la-la coaster|Подставка из Tequi-la-la
+bahama_wristband|e|u|25|🌴|||Bahama Mamas wristband|Браслет Bahama Mamas
+unicorn_token|e|u|20|🦄|||Vanilla Unicorn token|Жетон Vanilla Unicorn
+diamond_membership|e|e|2000|♦️|#2E4A5C||Diamond Casino membership|Членская карта казино Diamond
+lsc_receipt|e|c|1|🧾|#3A3A3A||LS Customs receipt|Чек из LS Customs
+ammunation_card|e|u|30|🎯|#5C1F1F||Ammu-Nation member card|Карта клиента Ammu-Nation
+binco_tag|e|c|1|🏷️|#1F3A6B||Binco tag|Бирка Binco
+ponsonbys_bag|e|u|60|🛍️|#222222||Ponsonbys bag|Пакет Ponsonbys
+coffee_mug|e|c|6|☕|#3A3A3A||Coffee mug|Кружка
+tea_bags|e|c|3|🫖|||Tea bags|Чайные пакетики
+spoon|e|c|1|🥄|||Spoon|Ложка
+fork|e|c|1|🍴|||Fork|Вилка
+plate|e|c|3|🍽️|||Plate|Тарелка
+frying_pan|e|c|10|🍳|||Frying pan|Сковородка
+kitchen_knife|e|c|8|🔪|||Kitchen knife|Кухонный нож
+salt_shaker|e|c|1|🧂|||Salt shaker|Солонка
+bottle_opener|e|c|2|🍾|#3A3A3A||Bottle opener|Открывашка
+can_opener|e|c|2|🥫|||Can opener|Консервный нож
+lunchbox|e|c|8|🍱|||Lunchbox|Ланчбокс
+thermos|e|c|12|🧉|||Thermos|Термос
+water_filter|e|c|15|🚰|||Water filter|Фильтр для воды
+ice_tray|e|c|2|🧊|||Ice tray|Форма для льда
+oven_mitt|e|c|3|🧤|#5C1F1F||Oven mitt|Прихватка
+dish_soap|e|c|2|🧴|#1F4A2E||Dish soap|Средство для посуды
+air_freshener|e|c|3|🌲|||Car air freshener|Автомобильная «ёлочка»
+extension_cord|e|c|6|🔌|#3A3A3A||Extension cord|Удлинитель
+duct_tape|e|c|4|🎞️|||Duct tape|Скотч
+glue|e|c|2|🧪|||Glue|Клей
+paint_can|e|c|12|🪣|#1F3A6B||Paint can|Банка краски
+nails|e|c|1|📍|||Nails|Гвозди
+tape_measure|e|c|5|📏|#F2C511||Tape measure|Рулетка
+spare_batteries|e|c|4|🔋|#5C1F1F||Spare batteries|Запасные батарейки
+pillow|e|c|10|🛏️|||Pillow|Подушка
+blanket|e|c|15|🛌|||Blanket|Одеяло
+doorbell|e|c|5|🔔|||Doorbell|Дверной звонок
+key_card|e|c|3|🪪|#1F3A4A||Hotel key card|Ключ-карта отеля
+mailbox_key|e|c|2|🗝️|#3A3A3A||Mailbox key|Ключ от почтового ящика
+trash_bag|e|c|1|🗑️|||Trash bag|Мусорный пакет
+clothes_hanger|e|c|1|👕|#888888||Clothes hanger|Вешалка
+detergent|e|c|6|🧺|#1F3A6B||Laundry detergent|Стиральный порошок
+clothes_iron|e|c|20|🔥|#3A3A3A||Clothes iron|Утюг
+vacuum_bag|e|c|3|🌀|#3A3A3A||Vacuum bag|Мешок для пылесоса
+fridge_magnet|e|c|2|🧲|#E84393||Fridge magnet|Магнит на холодильник
+photo_frame|e|c|10|🖼️|#3A3A3A||Photo frame|Фоторамка
+family_photo|e|c|1|📸|||Family photo|Семейное фото
+wedding_photo|e|u|5|💒|||Wedding photo|Свадебное фото
+baby_shoes|e|c|4|👶|||Baby shoes|Детские пинетки
+wristband|e|c|3|📿|#5C1F1F||Wristband|Браслет-фенечка
+gold_bracelet|e|u|90|📿|#6B5313||Gold bracelet|Золотой браслет
+anklet|e|c|15|📿|#1F3A4A||Anklet|Браслет на ногу
+cufflinks|e|r|300|💎|#3A3A3A||Cufflinks|Запонки
+tie_clip|e|u|70|👔|#6B5313||Tie clip|Зажим для галстука
+brooch|e|r|250|🏵️|#6B5313||Brooch|Брошь
+hairpin|e|c|2|📍|#E84393||Hairpin|Заколка
+hair_bow|e|c|1|🎀|||Hair bow|Бантик
+makeup_kit|e|u|45|💄|#5C1F3A||Makeup kit|Косметичка
+eyeliner|e|c|6|🖊️|#222222||Eyeliner|Подводка для глаз
+contact_lenses|e|c|10|👁️|||Contact lenses|Контактные линзы
+hearing_aid|e|u|80|👂|||Hearing aid|Слуховой аппарат
+dentures|e|c|5|🦷|||Dentures|Вставная челюсть
+razor|e|c|3|🪒|||Razor|Бритва
+deodorant|e|c|3|🧴|#1F3A6B||Deodorant|Дезодорант
+cologne|e|u|120|🧴|#6B5313||Cologne|Одеколон
+mints|e|c|1|🍬|#2DB84A||Mints|Мятные конфеты
+gum_pack|e|c|1|🍬|#E84393||Pack of gum|Пачка жвачки
+cigarette_case|e|r|260|🚬|#6B5313||Silver cigarette case|Серебряный портсигар
+zippo|e|u|50|🔥|#6B5313||Zippo lighter|Зажигалка Zippo
+pocket_watch|e|e|1600|⏱️|#6B5313||Pocket watch|Карманные часы
+skull_keychain|e|c|3|💀|||Skull keychain|Брелок-череп
+lucky_dice|e|u|40|🎲|#6B5313||Lucky dice|Счастливые кости
+rabbit_foot|e|u|30|🐇|||Rabbit's foot|Кроличья лапка
+prayer_beads|e|c|6|📿|#4A3423||Prayer beads|Чётки
+cross_pendant|e|u|70|✝️|||Cross pendant|Кулон с крестом
+star_pendant|e|u|70|✡️|||Star pendant|Кулон со звездой
+crescent_pendant|e|u|70|☪️|||Crescent pendant|Кулон с полумесяцем
+peace_pendant|e|c|15|☮️|||Peace pendant|Кулон «Пацифик»
+yin_yang_charm|e|c|10|☯️|||Yin-yang charm|Подвеска инь-ян
+passport|e|u|40|🛂|||Passport|Паспорт
+drivers_license|e|c|5|🪪|#1F3A6B||Driver's license|Водительские права
+birth_certificate|e|c|2|📜|||Birth certificate|Свидетельство о рождении
+bank_statement|e|c|2|🏦|||Bank statement|Банковская выписка
+checkbook|e|u|15|📒|#1F4A2E||Checkbook|Чековая книжка
+bonds|e|r|500|📈|||Bonds|Облигации
+stock_certificate|e|r|450|📊|||Stock certificate|Сертификат на акции
+property_deed|e|e|2200|📜|#6B5313||Property deed|Право собственности на дом
+last_will|e|u|30|📜|#3A3A3A||Last will|Завещание
+ransom_note|e|u|20|✉️|#5C1F1F||Ransom note|Записка с требованием выкупа
+blackmail_photos|e|r|600|📸|#5C1F1F||Blackmail photos|Компрометирующие фото
+secret_files|e|e|1800|💾|#7A1F1F||Drive with secret files|Флешка с секретными файлами
+encrypted_drive|e|r|700|💽|||Encrypted hard drive|Зашифрованный диск
+safe_combination|e|r|500|🔢|#6B5313||Safe combination|Код от сейфа
+treasure_map|e|e|2500|🗺️|#6B5313|map|Treasure map|Карта сокровищ
+pawn_ticket|e|c|2|🎫|#3A3A3A||Pawn ticket|Квитанция ломбарда
+betting_slip|e|c|5|🎰|#3A3A3A||Betting slip|Купон букмекера
+rare_stamps|e|e|1700|📮|#6B5313||Rare stamps|Редкие марки
+old_banknote|e|u|60|💴|||Old banknote|Старинная банкнота
+foreign_coins|e|u|80|💶|||Foreign coins|Иностранные монеты
+euro_cash|e|u|120|💶|#1F3A6B||Euro cash|Евро
+yen_cash|e|u|90|💴|#5C1F1F||Yen cash|Иены
+pound_cash|e|u|110|💷|||Pound cash|Фунты
+crypto_wallet|e|r|800|🪙|#2C3E50||Crypto hardware wallet|Аппаратный криптокошелёк
+gold_coin|e|e|2000|🪙|#6B5313||Gold coin|Золотая монета
+old_tennis_racket|e|c|10|🎾|#3A3A3A||Old tennis racket|Старая теннисная ракетка
+mini_bat|e|c|8|⚾|#4A3423||Souvenir bat|Сувенирная бита
+hockey_puck|e|c|4|🏒|||Hockey puck|Хоккейная шайба
+football_helmet|e|u|40|🏈|||Football helmet|Шлем для американского футбола
+rugby_ball|e|c|10|🏉|||Rugby ball|Мяч для регби
+volleyball|e|c|12|🏐|||Volleyball|Волейбольный мяч
+bowling_ball|e|u|30|🎳|#222222||Bowling ball|Шар для боулинга
+ski_goggles|e|u|35|🥽|#1F3A6B||Ski goggles|Горнолыжные очки
+swim_goggles|e|c|6|🥽|||Swim goggles|Очки для плавания
+snorkel|e|c|12|🤿|||Snorkel|Трубка для ныряния
+surf_fin|e|c|15|🏄|||Surfboard fin|Плавник для доски
+tent_peg|e|c|1|⛺|||Tent pegs|Колышки для палатки
+sleeping_bag|e|c|25|🛏️|#1F4A2E||Sleeping bag|Спальный мешок
+carabiner|e|c|4|🧗|||Carabiner|Карабин
+brass_compass|e|u|50|🧭|#6B5313||Brass compass|Латунный компас
+fishing_hooks|e|c|1|🪝|||Fishing hooks|Рыболовные крючки
+bait_box|e|c|2|🪱|||Bait box|Коробка с наживкой
+bike_lock|e|c|8|🔒|#F2C511||Bike lock|Велосипедный замок
+bike_helmet|e|c|20|⛑️|#1F3A6B||Bike helmet|Велошлем
+golf_tees|e|c|1|⛳|#4A3423||Golf tees|Подставки для гольфа
+toy_brick|e|c|1|🧱|#D8312E||Toy brick|Детский кубик
+marbles|e|c|2|🔵|#1F3A4A||Marbles|Шарики
+spinning_top|e|c|2|🪀|#5C1F1F||Spinning top|Юла
+jack_in_the_box|e|c|6|🤡|#F2C511||Jack-in-the-box|Чёртик из коробки
+water_gun|e|c|5|🔫|||Water gun|Водный пистолет
+toy_dinosaur|e|c|6|🦖|||Toy dinosaur|Игрушечный динозавр
+toy_unicorn|e|c|6|🦄|#E84393||Toy unicorn|Игрушечный единорог
+stuffed_dog|e|c|8|🐶|||Stuffed dog|Плюшевая собака
+toy_train|e|c|10|🚂|||Toy train|Игрушечный поезд
+toy_plane|e|c|8|✈️|||Toy plane|Игрушечный самолёт
+toy_boat|e|c|6|⛵|||Toy boat|Игрушечный кораблик
+toy_rocket|e|c|6|🚀|#2E1F4A||Toy rocket|Игрушечная ракета
+magic_wand|e|c|4|🪄|||Magic wand|Волшебная палочка
+magic_8_ball|e|u|15|🎱|||Magic 8-ball|Шар предсказаний
+puzzle_cube|e|c|8|🎲|#2F64E8||Puzzle cube|Кубик-головоломка
+kazoo|e|c|2|🎺|#E84393||Kazoo|Казу
+slime|e|c|2|🟢|||Slime|Лизун
+bubble_wand|e|c|1|🫧|||Bubble wand|Мыльные пузыри
+kids_drawing|e|c|1|🖍️|#F2C511||Kid's drawing|Детский рисунок
+sticker_book|e|c|3|📒|#E84393||Sticker book|Альбом с наклейками
+stuffed_squirrel|e|u|60|🐿️|||Stuffed squirrel|Чучело белки
+jar_of_teeth|e|r|120|🦷|#5C1F1F||Jar of teeth|Банка с зубами
+voodoo_doll|e|u|45|🪆|#4A3423||Voodoo doll|Кукла вуду
+ouija_board|e|u|70|🔮|#3A3A3A||Ouija board|Спиритическая доска
+bigfoot_hair|e|r|350|🦶|||Bigfoot hair|Шерсть Бигфута
+alien_egg|e|e|2500|🥚|#1F4A2E||Alien egg|Инопланетное яйцо
+mermaid_scale|e|r|400|🧜|||Mermaid scale|Чешуя русалки
+haunted_doll|e|r|300|🪆|#5C1F1F||Haunted doll|Проклятая кукла
+cursed_coin|e|r|330|🪙|#5C1F1F||Cursed coin|Проклятая монета
+message_in_bottle|e|u|50|🍾|#1F3A4A||Message in a bottle|Письмо в бутылке
+fossil|e|r|420|🦴|#6B5313||Fossil|Окаменелость
+dinosaur_tooth|e|e|1900|🦷|#6B5313||Dinosaur tooth|Зуб динозавра
+arrowhead|e|r|380|🏹|||Ancient arrowhead|Древний наконечник стрелы
+mummy_bandage|e|u|40|🧻|#6B5313||Mummy bandage|Бинт мумии
+lucky_cat|e|u|35|🐈|||Lucky cat figurine|Кошка удачи
+zip_ties|e|c|2|🔗|||Zip ties|Стяжки
+# ---------------------------------------------------------------- RP, set 2: lore food and drinks
+bs_heart_stopper|r|u|12|🍔|#F07A1A|feast@prop_cs_burger_01|Burger Shot Heart Stopper|Burger Shot «Сердечный приступ»
+bs_bleeder|r|c|6|🍔|#D8312E|eat@prop_cs_burger_01|Burger Shot Bleeder|Burger Shot «Кровоточащий»
+bs_money_shot|r|c|8|🍔|#2DB84A|eat@prop_cs_burger_01|Burger Shot Money Shot meal|Обед Burger Shot «Money Shot»
+bs_torpedo|r|c|7|🥖|#F07A1A|eat@prop_sandwich_01|Burger Shot Torpedo|Burger Shot «Торпеда»
+bs_meat_free|r|c|6|🥗|#2DB84A|eat@prop_cs_burger_01|Burger Shot Meat Free|Burger Shot «Без мяса»
+bs_double_shot|r|c|9|🍔|#5C3A13|eat@prop_cs_burger_01|Burger Shot Double Shot|Burger Shot «Двойной выстрел»
+bs_fries|r|c|3|🍟|#F07A1A|eat@prop_food_bs_chips|Burger Shot fries|Картошка Burger Shot
+bs_soda|r|c|2|🥤|#F07A1A|soda@prop_food_bs_juice01|Burger Shot soda|Газировка Burger Shot
+number_9|r|r|40|🍗|#F2C511|feast@prop_food_cb_burg01|Number 9|Номер 9
+number_9_large|r|e|55|🍗|#F07A1A|feast@prop_food_cb_burg01|Number 9 large|Номер 9 большой
+number_6_dip|r|u|15|🍗|#2DB84A|eat@prop_food_cb_burg01|Number 6 with extra dip|Номер 6 с дополнительным соусом
+number_7|r|u|12|🍗|#1F3A6B|eat@prop_food_cb_burg01|Number 7|Номер 7
+number_45_cheese|r|u|14|🧀|#F2C511|eat@prop_food_cb_burg01|Number 45 with cheese|Номер 45 с сыром
+cb_large_soda|r|c|3|🥤|#F2C511|soda@prop_food_cb_juice01|Cluckin' Bell large soda|Большая газировка Cluckin' Bell
+cb_nuggets|r|c|5|🍗||eat@prop_food_cb_nugets|Cluckin' Bell nuggets|Наггетсы Cluckin' Bell
+cb_wing_piece|r|c|5|🍗|#D8312E|eat|Cluckin' Bell wing piece|Крылышко Cluckin' Bell
+cb_fowlburger|r|c|6|🍔|#F2C511|eat@prop_food_cb_burg01|Cluckin' Bell Fowlburger|Курбургер Cluckin' Bell
+upnatom_triple|r|u|10|🍔|#1F3A6B|eat@prop_cs_burger_01|Up-n-Atom triple burger|Тройной бургер Up-n-Atom
+taco_bomb_burrito|r|c|6|🌯|#D8312E|eat|Taco Bomb burrito|Буррито Taco Bomb
+pizza_this_slice|r|c|5|🍕|#2DB84A|eat|Pizza This! slice|Кусок пиццы Pizza This!
+wigwam_burger|r|c|7|🍔|#5C1F1F|eat@prop_cs_burger_01|Wigwam burger|Бургер Wigwam
+lucky_plucker_bucket|r|u|18|🍗|#D8312E|feast|Lucky Plucker bucket|Ведёрко Lucky Plucker
+chihuahua_hotdog|r|c|4|🌭|#F2C511|eat@prop_cs_hotdog_01|Chihuahua hot dog|Хот-дог Chihuahua
+noodle_box|r|c|6|🍜||eat|Noodle box|Лапша в коробке
+sushi_roll|r|u|9|🍣||eat|Sushi roll|Ролл
+bagel|r|c|3|🥯||eat|Bagel|Бейгл
+pretzel|r|c|2|🥨||eat|Pretzel|Крендель
+ego_chaser|r|c|2|🍫|#F07A1A|snack@prop_choc_ego|Ego Chaser bar|Батончик Ego Chaser
+meteorite_bar|r|c|2|🍫|#2E1F4A|snack@prop_choc_meto|Meteorite bar|Батончик Meteorite
+ps_and_qs|r|c|1|🍬|#E84393|snack@prop_candy_pqs|P's & Q's|Конфеты P's & Q's
+phat_chips|r|c|2|🥔|#F2C511|snack|Phat Chips|Чипсы Phat Chips
+earthquakes|r|c|2|🍪|#4A3423|snack|EarthQuakes|Печенье EarthQuakes
+release_gum|r|c|1|🍬|#1F3A6B|snack|Release Gum|Жвачка Release
+candy_cane|r|c|1|🍭||snack|Candy cane|Леденец
+cupcake|r|c|3|🧁|#E84393|snack|Cupcake|Капкейк
+cookie|r|c|1|🍪||snack|Cookie|Печенье
+peanuts|r|c|1|🥜||snack|Peanuts|Арахис
+sprunk|r|c|2|🥤|#2DB84A|soda@prop_ld_can_01|Sprunk|Sprunk
+ecola_cherry|r|c|2|🥤|#7A1F1F|soda@prop_ecola_can|eCola Cherry|Вишнёвая eCola
+orang_o_tang|r|c|2|🍊||soda@prop_orang_can_01|Orang-O-Tang|Orang-O-Tang
+junk_energy|r|c|3|⚡|#2DB84A|soda@prop_energy_drink|Junk energy drink|Энергетик Junk
+raine_water|r|c|2|💧|#1F3A6B|soda@prop_ld_flow_bottle|Raine water|Вода Raine
+bm_latte|r|u|6|☕|#4A3423|coffee|Bean Machine latte|Латте Bean Machine
+bm_espresso|r|c|4|☕|#222222|coffee|Bean Machine espresso|Эспрессо Bean Machine
+milkshake|r|c|4|🥤|#E84393|soda|Milkshake|Молочный коктейль
+lemonade|r|c|2|🍋||soda|Lemonade|Лимонад
+iced_tea|r|c|2|🧋||soda|Iced tea|Холодный чай
+pisswasser|r|c|4|🍺|#D4A017|drink|Pißwasser|Pißwasser
+logger_beer|r|c|4|🍺|#4A3423|drink|Logger beer|Пиво Logger
+patriot_beer|r|c|5|🍺|#1F3A6B|drink|Patriot beer|Пиво Patriot
+am_beer|r|c|4|🍺|#F2C511|drink|A.M. beer|Пиво A.M.
+dusche_gold|r|c|6|🍺|#6B5313|drink|Dusche Gold|Dusche Gold
+stronzo|r|c|5|🍺|#2DB84A|drink|Stronzo|Пиво Stronzo
+macbeth_whisky|r|u|45|🥃|#4A3423|booze|Macbeth whisky|Виски Macbeth
+richards_whiskey|r|u|40|🥃|#6B5313|booze|Richard's Majestic whiskey|Виски Richard's Majestic
+cherenkov_vodka|r|u|30|🍸|#1F3A6B|booze|Cherenkov vodka|Водка Cherenkov
+nogo_vodka|r|u|35|🍸|#3A3A3A|booze|Nogo vodka|Водка Nogo
+bleuterd_champagne|r|e|900|🍾|#6B5313|booze|Bleuter'd champagne|Шампанское Bleuter'd
+cheap_wine|r|c|3|🍷|#5C1F1F|stupor|Cheap wine in a bag|Дешёвое вино в пакете
+redwood_cigs|r|c|7|🚬|#D8312E|smoke|Redwood cigarettes|Сигареты Redwood
+debonaire_cigs|r|c|8|🚬|#1F3A6B|smoke|Debonaire cigarettes|Сигареты Debonaire
+cigarillo|r|c|5|🚬|#4A3423|aa_smoke|Cigarillo|Сигарилла
+rolling_tobacco|r|c|4|🚬|#3A3A3A|smoke|Rolling tobacco|Табак для самокруток
+cuban_cigar|r|r|120|🚬|#6B5313|smoke|Cuban cigar|Кубинская сигара
+# ---------------------------------------------------------------- RP, set 2: things to do
+pom_poms|r|c|15|🎉|#E84393|cheer|Pom-poms|Помпоны
+foam_finger|r|c|8|👆||cheer|Foam finger|Поролоновая перчатка болельщика
+garden_trowel|r|c|10|🌱||garden|Garden trowel|Садовый совок
+leaf_rake|r|c|8|🍂||garden|Leaf rake|Грабли
+cleaning_cloth|r|c|2|🧽|#1F3A6B|clean|Cleaning cloth|Тряпка
+feather_duster|r|c|4|🪶|#E84393|clean|Feather duster|Метёлка для пыли
+mop|r|c|10|🧹|#1F3A6B|broom|Mop|Швабра
+wash_kit|r|c|3|🧼|#1F3A4A|wash|Wash kit|Набор для умывания
+mechanic_toolkit|r|u|150|🔧|#3A3A3A|mechanic|Mechanic toolkit|Набор механика
+exercise_mat|r|c|25|🤸||pushups|Exercise mat|Коврик для упражнений
+ab_wheel|r|c|20|🛞||situps|Ab wheel|Ролик для пресса
+running_shoes|r|u|80|👟|#1F4A2E|jog|Running shoes|Беговые кроссовки
+sweatband|r|c|5|🏃||power_walk|Sweatband|Напульсник
+protein_shaker|r|u|30|💪||flex|Protein shaker|Шейкер для протеина
+beach_towel|r|c|15|🏖️||sunbathe|Beach towel|Пляжное полотенце
+lounger_pad|r|c|20|🏝️||sunbathe_back|Lounger pad|Матрас для шезлонга
+picnic_blanket|r|c|20|🧺|#5C1F1F|picnic|Picnic blanket|Плед для пикника
+cardboard_bed|r|c|1|📦|#4A3423|slumped|Cardboard bed|Картонная лежанка
+hand_warmers|r|c|4|🔥|#5C1F1F|fire|Hand warmers|Грелки для рук
+silver_paint|r|u|40|🗿|#888888|statue|Silver body paint|Серебряная краска для тела
+superhero_cape|r|u|60|🦸|#D8312E|superhero|Superhero cape|Плащ супергероя
+traffic_wand|r|c|10|🚦||parking|Traffic wand|Регулировочный жезл
+security_vest|r|c|25|🦺|#F2C511|guard|Security vest|Жилет охранника
+fake_police_badge|r|r|300|👮||cop|Fake police badge|Поддельный полицейский значок
+shopping_list|r|c|1|📝||window_shop|Shopping list|Список покупок
+comfy_hoodie|r|c|20|🧥||lean|Comfy hoodie|Уютная толстовка
+vlog_phone|r|u|180|📹|#E84393|film|Vlogging phone|Телефон для влогов
+texting_phone|r|u|150|📱|#1F3A6B|text|Phone with chats|Телефон с переписками
+hiking_backpack|r|u|70|🎒|#1F4A2E|hiker|Hiking backpack|Туристический рюкзак
+dealer_stash|r|r|400|💰|#3A3A3A|deal|Dealer's stash|Заначка барыги
+dealer_jacket|r|u|90|🧥|#222222|deal_hard|Dealer's jacket|Куртка барыги
+watch_to_check|r|c|20|⌚|#5C1F1F|impatient|Watch|Наручные часы
+saxophone|r|r|450|🎷||music|Saxophone|Саксофон
+ring_light|r|u|50|💡|#E84393|selfie|Ring light|Кольцевая лампа
+field_guide|r|c|5|📗||map|Field guide|Путеводитель
+birding_binoculars|r|u|140|🔭|#1F4A2E|binoculars|Birding binoculars|Бинокль орнитолога
+
+# ---- 2026-11: 450 more items (real things people carry, dishes and drinks)
+business_card|e|c|2|📦|||Business card|Визитка
+receipt|e|c|1|📦|||Receipt|Чек
+gift_card|e|u|50|📦|||Gift card|Подарочная карта
+loyalty_card|e|c|3|📦|||Store loyalty card|Карта постоянного покупателя
+library_card|e|c|2|📦|||Library card|Читательский билет
+student_id|e|c|5|📦|||Student ID|Студенческий билет
+gym_card|e|c|8|📦|||Gym membership card|Абонемент в спортзал
+insurance_card|e|c|6|📦|||Health insurance card|Медицинская страховка
+ssn_card|e|u|40|📦|||Social security card|Карточка социального страхования
+speeding_ticket|e|c|1|📦|||Speeding ticket|Штраф за превышение
+court_summons|e|c|1|📦|||Court summons|Повестка в суд
+pay_stub|e|c|2|📦|||Pay stub|Расчётный листок
+rent_receipt|e|c|1|📦|||Rent receipt|Квитанция за аренду
+bus_ticket|e|c|2|📦|||Bus ticket|Автобусный билет
+train_ticket|e|c|4|📦|||Train ticket|Билет на поезд
+plane_ticket|e|u|120|📦|||Plane ticket|Билет на самолёт
+boarding_pass|e|c|10|📦|||LSIA boarding pass|Посадочный талон LSIA
+concert_ticket|e|u|60|📦|||Vinewood Bowl concert ticket|Билет на концерт в Vinewood Bowl
+arena_ticket|e|u|70|📦|||Maze Bank Arena ticket|Билет на Maze Bank Arena
+raffle_ticket|e|c|1|📦|||Raffle ticket|Лотерейный купон
+coupon_book|e|c|3|📦|||Coupon booklet|Книжка купонов
+money_order|e|u|150|📦|||Money order|Денежный перевод
+cashiers_check|e|r|500|📦|||Cashier's check|Банковский чек
+loan_contract|e|c|2|📦|||Payday loan contract|Договор микрозайма
+utility_bill|e|c|1|📦|||Utility bill|Счёт за коммуналку
+eviction_notice|e|c|1|📦|||Eviction notice|Уведомление о выселении
+resume|e|c|1|📦|||Resume|Резюме
+polaroid|e|c|5|📦|||Polaroid photo|Полароидный снимок
+napkin_number|e|c|1|📦|||Napkin with a phone number|Салфетка с номером телефона
+prescription|e|c|3|📦|||Prescription slip|Рецепт
+doctors_note|e|c|1|📦|||Doctor's note|Справка от врача
+car_title|e|u|80|📦|||Car title|ПТС
+registration|e|c|3|📦|||Vehicle registration|Регистрация автомобиля
+lease|e|c|2|📦|||Apartment lease|Договор аренды квартиры
+job_application|e|c|1|📦|||Job application|Анкета на работу
+diploma|e|u|30|📦|||Diploma|Диплом
+report_card|e|c|1|📦|||Report card|Табель успеваемости
+award_certificate|e|c|4|📦|||Award certificate|Почётная грамота
+takeout_menu|e|c|1|📦|||Takeout menu|Меню доставки
+flyer|e|c|1|📦|||Party flyer|Флаер вечеринки
+tow_receipt|e|c|1|📦|||Tow yard receipt|Квитанция штрафстоянки
+valet_ticket|e|c|2|📦|||Valet ticket|Талон парковщика
+toll_pass|e|c|15|📦|||Toll pass|Транспондер платной дороги
+parking_permit|e|c|5|📦|||Parking permit|Парковочный пропуск
+pawn_receipt|e|c|2|📦|||Pawnshop receipt|Квитанция ломбарда
+ammu_receipt|e|c|2|📦|||Ammu-Nation receipt|Чек Ammu-Nation
+store_receipt|e|c|1|📦|||24/7 receipt|Чек 24/7
+globe_oil_card|e|c|4|📦|||Globe Oil rewards card|Карта Globe Oil
+mors_card|e|c|6|📦|||Mors Mutual insurance card|Страховка Mors Mutual
+pdm_brochure|e|c|3|📦|||Premium Deluxe Motorsport brochure|Буклет Premium Deluxe Motorsport
+legendary_catalog|e|u|20|📦|||Legendary Motorsport catalog|Каталог Legendary Motorsport
+weazel_paper|e|c|2|📦|||Weazel News newspaper|Газета Weazel News
+bank_card_liberty|e|u|25|📦|||Bank of Liberty card|Карта Bank of Liberty
+maze_checkbook|e|u|30|📦|||Maze Bank checkbook|Чековая книжка Maze Bank
+prepaid_card|e|u|100|📦|||Prepaid debit card|Предоплаченная карта
+travelers_cheques|e|r|400|📦|||Traveler's cheques|Дорожные чеки
+hundred_bill|e|u|100|📦|||$100 bill|Купюра в $100
+fifty_bill|e|u|50|📦|||$50 bill|Купюра в $50
+twenties|e|u|60|📦|||Folded twenties|Сложенные двадцатки
+quarter_roll|e|c|10|📦|||Roll of quarters|Столбик монет по 25 центов
+money_clip|e|u|140|📦|||Money clip with cash|Зажим с деньгами
+silver_dollar|e|u|45|📦|||Silver dollar|Серебряный доллар
+two_dollar_bill|e|c|4|📦|||$2 bill|Купюра в $2
+casino_marker|e|r|600|📦|||Casino marker|Расписка казино
+poker_winnings|e|u|220|📦|||Poker winnings|Выигрыш в покер
+cash_envelope|e|r|750|📦|||Envelope of cash|Конверт с деньгами
+key_fob|e|u|70|📦|||Car key fob|Брелок от машины
+moto_key|e|c|25|📦|||Motorcycle key|Ключ от мотоцикла
+office_keycard|e|u|40|📦|||Office keycard|Пропуск в офис
+deposit_box_key|e|r|300|📦|||Safe deposit box key|Ключ от банковской ячейки
+garage_remote|e|c|20|📦|||Garage door remote|Пульт от гаража
+key_ring|e|c|12|📦|||Ring of keys|Связка ключей
+storage_key|e|c|15|📦|||Storage unit key|Ключ от бокса
+vending_key|e|u|35|📦|||Vending machine key|Ключ от торгового автомата
+handcuff_key|g|c|20|📦|||Handcuff key|Ключ от наручников
+silver_chain|e|u|160|📦|||Silver chain|Серебряная цепочка
+pearl_necklace|e|r|900|📦|||Pearl necklace|Жемчужное ожерелье
+tennis_bracelet|e|e|2400|📦|||Diamond tennis bracelet|Бриллиантовый браслет
+charm_bracelet|e|u|180|📦|||Charm bracelet|Браслет с подвесками
+class_ring|e|u|220|📦|||Class ring|Выпускной перстень
+wedding_band|e|r|450|📦|||Wedding band|Обручальное кольцо
+engagement_ring|e|e|3200|📦|||Engagement ring|Помолвочное кольцо
+signet_ring|e|r|520|📦|||Signet ring|Печатка
+stud_earrings|e|u|240|📦|||Diamond studs|Серьги-гвоздики с бриллиантами
+hoop_earrings|e|u|130|📦|||Gold hoop earrings|Золотые серьги-кольца
+nose_ring|e|c|30|📦|||Nose ring|Кольцо в нос
+locket|e|u|190|📦|||Locket|Медальон
+dog_tags|e|c|25|📦|||Dog tags|Армейские жетоны
+rosary|e|c|30|📦|||Rosary|Чётки с крестом
+st_christopher|e|u|110|📦|||Saint Christopher medal|Медальон святого Христофора
+sapphire|e|e|2600|📦|||Sapphire|Сапфир
+ruby|e|e|2800|📦|||Ruby|Рубин
+emerald|e|e|3000|📦|||Emerald|Изумруд
+pearl|e|r|380|📦|||Loose pearl|Жемчужина
+gold_nugget|e|e|2100|📦|||Gold nugget|Золотой самородок
+silver_bar|e|r|900|📦|||Silver bar|Серебряный слиток
+platinum_watch|e|l|9000|📦|||Platinum watch|Платиновые часы
+fake_rolex|e|c|40|📦|||Knock-off watch|Поддельные часы
+fake_bag|e|c|60|📦|||Knock-off designer bag|Поддельная брендовая сумка
+jade_figurine|e|r|800|📦|||Jade figurine|Нефритовая статуэтка
+silver_candlestick|e|r|420|📦|||Silver candlestick|Серебряный подсвечник
+crystal_decanter|e|r|520|📦|||Crystal decanter|Хрустальный графин
+porcelain_figure|e|u|160|📦|||Porcelain figurine|Фарфоровая статуэтка
+jeweled_egg|e|l|12000|📦|||Jeweled egg|Ювелирное яйцо
+vintage_camera|e|r|650|📦|||Vintage camera|Винтажный фотоаппарат
+war_medal|e|r|480|📦|||War medal|Военная медаль
+purple_heart|e|e|1500|📦|||Purple Heart|Медаль «Пурпурное сердце»
+signed_baseball|e|r|700|📦|||Signed baseball|Мяч с автографом
+rookie_card|e|e|1800|📦|||Rookie trading card|Редкая коллекционная карточка
+comic_first|e|e|2200|📦|||First-issue comic|Первый выпуск комикса
+coin_album|e|r|650|📦|||Coin collection album|Альбом с монетами
+boxed_toy|e|r|550|📦|||Vintage toy in box|Винтажная игрушка в коробке
+silver_spoon|e|u|90|📦|||Antique silver spoon|Старинная серебряная ложка
+beanie|e|c|15|📦|||Beanie|Шапка-бини
+bucket_hat|e|c|18|📦|||Bucket hat|Панама
+cowboy_hat|e|c|40|📦|||Cowboy hat|Ковбойская шляпа
+fedora|e|c|35|📦|||Fedora|Федора
+snapback|e|c|25|📦|||Snapback cap|Кепка снепбэк
+headband|e|c|8|📦|||Headband|Повязка на голову
+leather_belt|e|c|30|📦|||Leather belt|Кожаный ремень
+designer_belt|e|r|420|📦|||Designer belt|Брендовый ремень
+bow_tie|e|c|15|📦|||Bow tie|Галстук-бабочка
+leather_jacket|e|u|180|📦|||Leather jacket|Кожаная куртка
+denim_jacket|e|c|50|📦|||Denim jacket|Джинсовая куртка
+windbreaker|e|c|40|📦|||Windbreaker|Ветровка
+raincoat|e|c|30|📦|||Raincoat|Дождевик
+socks|e|c|4|📦|||Socks|Носки
+flip_flops|e|c|6|📦|||Flip-flops|Шлёпанцы
+loafers|e|u|90|📦|||Leather loafers|Кожаные лоферы
+cowboy_boots|e|u|120|📦|||Cowboy boots|Ковбойские сапоги
+work_boots|e|c|60|📦|||Work boots|Рабочие ботинки
+leather_gloves|e|c|35|📦|||Leather gloves|Кожаные перчатки
+tote_bag|e|c|12|📦|||Tote bag|Сумка-шопер
+fanny_pack|e|c|20|📦|||Fanny pack|Поясная сумка
+messenger_bag|e|c|45|📦|||Messenger bag|Сумка-почтальонка
+duffel_bag|e|c|40|📦|||Duffel bag|Спортивная сумка
+clutch|e|u|140|📦|||Clutch purse|Клатч
+sunglasses_case|e|c|10|📦|||Sunglasses case|Футляр для очков
+baseball_jersey|e|u|70|📦|||Baseball jersey|Бейсбольная футболка
+track_jacket|e|c|35|📦|||Track jacket|Олимпийка
+silk_scarf|e|u|120|📦|||Silk scarf|Шёлковый платок
+cufflink_box|e|r|380|📦|||Cufflinks in a box|Запонки в коробочке
+hair_clip|e|c|4|📦|||Hair clip|Заколка
+hair_ties|e|c|2|📦|||Hair ties|Резинки для волос
+hand_sanitizer|e|c|3|📦|||Hand sanitizer|Антисептик для рук
+lip_balm|e|c|3|📦|||Lip balm|Гигиеническая помада
+sunscreen|e|c|8|📦|||Sunscreen|Солнцезащитный крем
+tissues|e|c|2|📦|||Pocket tissues|Бумажные платки
+wet_wipes|e|c|3|📦|||Wet wipes|Влажные салфетки
+nail_clippers|e|c|3|📦|||Nail clippers|Кусачки для ногтей
+tweezers|e|c|3|📦|||Tweezers|Пинцет
+compact_powder|e|c|12|📦|||Compact powder|Компактная пудра
+mascara|e|c|10|📦|||Mascara|Тушь для ресниц
+hair_gel|e|c|6|📦|||Hair gel|Гель для волос
+hair_spray|e|c|6|📦|||Hairspray|Лак для волос
+floss|e|c|2|📦|||Dental floss|Зубная нить
+mouthwash|e|c|5|📦|||Mouthwash|Ополаскиватель для рта
+toothpaste|e|c|3|📦|||Toothpaste|Зубная паста
+shaving_cream|e|c|4|📦|||Shaving cream|Пена для бритья
+electric_shaver|e|u|70|📦|||Electric shaver|Электробритва
+hair_clipper|e|u|60|📦|||Hair clipper|Машинка для стрижки
+false_lashes|e|c|6|📦|||False eyelashes|Накладные ресницы
+nail_file|e|c|2|📦|||Nail file|Пилочка для ногтей
+inhaler|e|c|25|📦|||Asthma inhaler|Ингалятор
+insulin_pen|e|u|90|📦|||Insulin pen|Инсулиновая ручка
+glucose_meter|e|u|45|📦|||Glucose meter|Глюкометр
+epipen|e|u|120|📦|||Epinephrine pen|Автоинжектор адреналина
+pill_organizer|e|c|6|📦|||Pill organizer|Таблетница
+pill_bottle|e|c|8|📦|||Prescription bottle|Баночка с лекарством
+eye_drops|e|c|5|📦|||Eye drops|Глазные капли
+cough_drops|e|c|2|📦|||Cough drops|Леденцы от кашля
+antacid|e|c|3|📦|||Antacid tablets|Таблетки от изжоги
+reading_glasses|e|c|15|📦|||Reading glasses|Очки для чтения
+glasses_case|e|c|6|📦|||Glasses case|Футляр для очков
+gauze|e|c|4|📦|||Gauze roll|Бинт
+medical_tape|e|c|3|📦|||Medical tape|Медицинский пластырь в рулоне
+tourniquet|e|u|30|📦|||Tourniquet|Жгут
+ice_pack|e|c|5|📦|||Ice pack|Охлаждающий пакет
+surgical_mask|e|c|1|📦|||Face mask|Медицинская маска
+latex_gloves|e|c|2|📦|||Latex gloves|Латексные перчатки
+suture_kit|e|u|40|📦|||Suture kit|Набор для швов
+burn_cream|e|c|6|📦|||Burn cream|Крем от ожогов
+antiseptic_wipes|e|c|3|📦|||Antiseptic wipes|Антисептические салфетки
+cough_syrup|e|c|8|📦|||Cough syrup|Сироп от кашля
+aspirin|e|c|4|📦|||Aspirin|Аспирин
+vape_pen|e|c|25|📦|||Vape pen|Электронная сигарета
+vape_juice|e|c|10|📦|||Vape liquid|Жидкость для вейпа
+matchbox|e|c|1|📦|||Matchbox|Коробок спичек
+redwood_lighter|e|c|6|📦|||Redwood lighter|Зажигалка Redwood
+hip_flask|e|u|45|📦|||Hip flask|Фляжка
+flip_phone|e|c|35|📦|||Flip phone|Раскладушка
+ifruit_phone|e|r|650|📦|||iFruit phone|Телефон iFruit
+badger_phone|e|u|180|📦|||Badger phone|Телефон Badger
+facade_phone|e|u|220|📦|||Facade phone|Телефон Facade
+phone_case|e|c|8|📦|||Phone case|Чехол для телефона
+wired_earphones|e|c|10|📦|||Wired earphones|Проводные наушники
+usb_cable|e|c|4|📦|||USB cable|USB-кабель
+portable_speaker|e|u|80|📦|||Portable speaker|Портативная колонка
+digital_camera|e|u|240|📦|||Digital camera|Цифровой фотоаппарат
+camera_lens|e|r|600|📦|||Camera lens|Объектив
+external_drive|e|u|90|📦|||External hard drive|Внешний жёсткий диск
+graphics_card|e|e|1400|📦|||Graphics card|Видеокарта
+ram_stick|e|u|70|📦|||RAM stick|Планка оперативной памяти
+cpu_chip|e|r|450|📦|||CPU|Процессор
+wireless_mouse|e|c|20|📦|||Wireless mouse|Беспроводная мышь
+gps_tracker|e|u|50|📦|||GPS tracker tag|GPS-метка
+hidden_camera|g|r|350|📦|||Hidden camera|Скрытая камера
+voice_recorder|e|u|60|📦|||Voice recorder|Диктофон
+cb_radio|e|u|80|📦|||CB radio|Рация CB
+portable_dvd|e|u|70|📦|||Portable DVD player|Портативный DVD-плеер
+walkman|e|u|60|📦|||Cassette player|Кассетный плеер
+instant_camera|e|u|90|📦|||Instant camera|Фотоаппарат моментальной печати
+film_roll|e|c|8|📦|||Roll of film|Фотоплёнка
+car_charger|e|c|8|📦|||Car charger|Автомобильная зарядка
+solar_charger|e|c|30|📦|||Solar charger|Солнечная зарядка
+ereader_case|e|c|10|📦|||Tablet sleeve|Чехол для планшета
+smart_ring|e|u|200|📦|||Smart ring|Умное кольцо
+dj_headphones|e|u|140|📦|||DJ headphones|Диджейские наушники
+crypto_miner|e|r|900|📦|||USB crypto miner|USB-майнер
+pocket_knife|e|c|20|📦|||Pocket knife|Перочинный нож
+multitool|e|u|45|📦|||Multitool|Мультитул
+box_cutter|e|c|4|📦|||Box cutter|Канцелярский нож
+pliers|e|c|10|📦|||Pliers|Плоскогубцы
+wire_cutters|e|c|10|📦|||Wire cutters|Кусачки
+allen_keys|e|c|6|📦|||Allen keys|Шестигранники
+socket_wrench|e|c|18|📦|||Socket wrench|Трещотка
+hacksaw|e|c|15|📦|||Hacksaw|Ножовка по металлу
+tire_gauge|e|c|6|📦|||Tire pressure gauge|Манометр для шин
+jumper_cables|e|c|25|📦|||Jumper cables|Провода для прикуривания
+spark_plug|e|c|5|📦|||Spark plug|Свеча зажигания
+car_fuse|e|c|2|📦|||Car fuse|Автомобильный предохранитель
+motor_oil|e|c|12|📦|||Motor oil|Моторное масло
+lube_spray|e|c|6|📦|||Lubricant spray|Смазка-спрей
+rope|e|c|10|📦|||Coil of rope|Моток верёвки
+bungee_cord|e|c|4|📦|||Bungee cord|Эластичный шнур
+work_gloves|e|c|8|📦|||Work gloves|Рабочие перчатки
+safety_glasses|e|c|6|📦|||Safety glasses|Защитные очки
+hard_hat|e|c|20|📦|||Hard hat|Строительная каска
+electrical_tape|e|c|2|📦|||Electrical tape|Изолента
+headlamp|e|c|15|📦|||Headlamp|Налобный фонарь
+lantern|e|c|20|📦|||Camping lantern|Походный фонарь
+paint_roller|e|c|8|📦|||Paint roller|Малярный валик
+staple_gun|e|c|15|📦|||Staple gun|Строительный степлер
+spirit_level|e|c|10|📦|||Spirit level|Строительный уровень
+drill_bits|e|c|12|📦|||Drill bit set|Набор свёрл
+cordless_drill|e|u|90|📦|||Cordless drill|Аккумуляторная дрель
+saw_blade|e|c|15|📦|||Circular saw blade|Пильный диск
+crowbar|g|c|20|📦|||Crowbar|Монтировка
+bolt_cutters|g|u|40|📦|||Bolt cutters|Болторез
+lock_picks|g|u|60|📦|||Lock picks|Отмычки
+slim_jim|g|c|25|📦|||Slim jim|Инструмент для вскрытия авто
+glass_breaker|g|c|15|📦|||Window punch|Стеклобой
+signal_jammer|g|r|500|📦|||Signal jammer|Глушилка
+key_programmer|g|r|650|📦|||Key programmer|Программатор ключей
+baseball_glove|e|c|30|📦|||Baseball glove|Бейсбольная перчатка
+golf_glove|e|c|15|📦|||Golf glove|Перчатка для гольфа
+poker_set|e|u|60|📦|||Poker chip set|Набор для покера
+tennis_can|e|c|6|📦|||Can of tennis balls|Банка теннисных мячей
+shuttlecock|e|c|2|📦|||Shuttlecock|Волан
+jump_rope|e|c|6|📦|||Jump rope|Скакалка
+resistance_band|e|c|8|📦|||Resistance band|Фитнес-резинка
+hand_wraps|e|c|8|📦|||Boxing hand wraps|Боксёрские бинты
+mouthguard|e|c|5|📦|||Mouthguard|Капа
+skate_wheels|e|c|15|📦|||Skateboard wheels|Колёса для скейта
+fishing_reel|e|c|30|📦|||Fishing reel|Рыболовная катушка
+fishing_line|e|c|5|📦|||Fishing line|Леска
+hunting_knife|e|u|60|📦|||Hunting knife|Охотничий нож
+camping_stove|e|c|30|📦|||Camping stove|Походная горелка
+canteen|e|c|10|📦|||Canteen|Фляга
+sketchbook|e|c|8|📦|||Sketchbook|Скетчбук
+colored_pencils|e|c|6|📦|||Colored pencils|Цветные карандаши
+watercolors|e|c|10|📦|||Watercolor set|Акварель
+guitar_picks|e|c|2|📦|||Guitar picks|Медиаторы
+guitar_strings|e|c|8|📦|||Guitar strings|Гитарные струны
+drumsticks|e|c|10|📦|||Drumsticks|Барабанные палочки
+sheet_music|e|c|3|📦|||Sheet music|Ноты
+metronome|e|c|20|📦|||Metronome|Метроном
+comic_book|e|c|4|📦|||Comic book|Комикс
+graphic_novel|e|c|15|📦|||Graphic novel|Графический роман
+crossword_book|e|c|3|📦|||Crossword book|Сборник кроссвордов
+cookbook|e|c|12|📦|||Cookbook|Кулинарная книга
+hardcover_novel|e|c|15|📦|||Hardcover novel|Роман в твёрдой обложке
+textbook|e|c|20|📦|||Textbook|Учебник
+self_help_book|e|c|10|📦|||Self-help book|Книга по саморазвитию
+motorcycle_gloves|e|c|30|📦|||Motorcycle gloves|Мотоперчатки
+bike_light|e|c|10|📦|||Bike light|Велофонарь
+water_bottle_steel|e|c|12|📦|||Steel water bottle|Металлическая бутылка
+trading_cards|e|c|5|📦|||Pack of trading cards|Пачка коллекционных карточек
+action_figure|e|c|15|📦|||Action figure|Фигурка героя
+fashion_doll|e|c|12|📦|||Fashion doll|Кукла
+toy_soldiers|e|c|5|📦|||Toy soldiers|Игрушечные солдатики
+toy_truck|e|c|10|📦|||Toy truck|Игрушечный грузовик
+coloring_book|e|c|3|📦|||Coloring book|Раскраска
+bouncy_ball|e|c|1|📦|||Bouncy ball|Мячик-попрыгунчик
+pacifier_real|e|c|3|📦|||Pacifier|Соска-пустышка
+baby_rattle|e|c|4|📦|||Baby rattle|Погремушка
+sippy_cup|e|c|4|📦|||Sippy cup|Детский поильник
+dash_bobblehead|e|c|8|📦|||Dashboard bobblehead|Фигурка-болванчик
+fuzzy_dice|e|c|5|📦|||Fuzzy dice|Пушистые кубики
+steering_lock|e|c|30|📦|||Steering wheel lock|Блокиратор руля
+car_manual|e|c|3|📦|||Owner's manual|Инструкция к машине
+hubcap|e|c|15|📦|||Hubcap|Колпак колеса
+moto_helmet|e|u|90|📦|||Motorcycle helmet|Мотошлем
+incense|e|c|3|📦|||Incense sticks|Благовония
+ashtray|e|c|5|📦|||Ashtray|Пепельница
+wine_glass|e|c|5|📦|||Wine glass|Бокал для вина
+whiskey_glass|e|c|6|📦|||Whiskey glass|Стакан для виски
+beer_mug|e|c|6|📦|||Beer mug|Пивная кружка
+cocktail_shaker|e|c|15|📦|||Cocktail shaker|Шейкер
+corkscrew|e|c|5|📦|||Corkscrew|Штопор
+cheese_grater|e|c|5|📦|||Cheese grater|Тёрка
+measuring_cup|e|c|3|📦|||Measuring cup|Мерный стакан
+rolling_pin|e|c|5|📦|||Rolling pin|Скалка
+cutting_board|e|c|8|📦|||Cutting board|Разделочная доска
+ladle|e|c|4|📦|||Ladle|Половник
+spatula|e|c|4|📦|||Spatula|Лопатка
+whisk|e|c|4|📦|||Whisk|Венчик
+food_container|e|c|3|📦|||Food container|Контейнер для еды
+paper_plates|e|c|2|📦|||Paper plates|Бумажные тарелки
+pepper_grinder|e|c|6|📦|||Pepper grinder|Мельница для перца
+hot_sauce|e|c|4|📦|||Hot sauce|Острый соус
+ketchup|e|c|3|📦|||Ketchup bottle|Бутылка кетчупа
+olive_oil|e|c|8|📦|||Olive oil|Оливковое масло
+coffee_beans|e|c|12|📦|||Bag of coffee beans|Пачка кофейных зёрен
+sugar_packets|e|c|1|📦|||Sugar packets|Пакетики сахара
+honey_jar|e|c|6|📦|||Honey jar|Банка мёда
+jam_jar|e|c|4|📦|||Jar of jam|Банка джема
+spice_jar|e|c|3|📦|||Spice jar|Баночка специй
+cereal_box|e|c|4|📦|||Cereal box|Коробка хлопьев
+canned_beans|e|c|2|📦|||Canned beans|Банка фасоли
+canned_soup|e|c|2|📦|||Canned soup|Банка супа
+noodle_pack|e|c|1|📦|||Instant noodles|Лапша быстрого приготовления
+dog_food|e|c|3|📦|||Can of dog food|Банка собачьего корма
+cat_toy|e|c|2|📦|||Cat toy|Игрушка для кошки
+pet_collar|e|c|8|📦|||Pet collar|Ошейник
+seed_packet|e|c|2|📦|||Seed packet|Пакетик семян
+garden_gloves|e|c|5|📦|||Garden gloves|Садовые перчатки
+hose_nozzle|e|c|6|📦|||Hose nozzle|Насадка для шланга
+wall_clock|e|c|12|📦|||Wall clock|Настенные часы
+desk_lamp|e|c|15|📦|||Desk lamp|Настольная лампа
+night_light|e|c|5|📦|||Night light|Ночник
+toilet_paper|e|c|1|📦|||Toilet paper|Туалетная бумага
+sponge|e|c|1|📦|||Sponge|Губка
+scrub_brush|e|c|3|📦|||Scrub brush|Щётка для мытья
+rubber_gloves|e|c|3|📦|||Rubber gloves|Резиновые перчатки
+bleach|e|c|4|📦|||Bleach|Отбеливатель
+air_spray|e|c|4|📦|||Air freshener spray|Освежитель воздуха
+bug_spray|e|c|5|📦|||Insect spray|Спрей от насекомых
+mouse_trap|e|c|2|📦|||Mouse trap|Мышеловка
+fly_swatter|e|c|2|📦|||Fly swatter|Мухобойка
+fire_extinguisher|e|c|25|📦|||Small fire extinguisher|Огнетушитель
+smoke_detector|e|c|10|📦|||Smoke detector|Датчик дыма
+candle_jar|e|c|8|📦|||Scented candle|Ароматическая свеча
+photo_album|e|c|10|📦|||Photo album|Фотоальбом
+snow_boots|e|c|30|📦|||Snow boots|Зимние ботинки
+stapler|e|c|6|📦|||Stapler|Степлер
+paper_clips|e|c|1|📦|||Paper clips|Скрепки
+rubber_stamp|e|c|5|📦|||Rubber stamp|Печать
+highlighter|e|c|2|📦|||Highlighter|Текстовыделитель
+marker|e|c|2|📦|||Permanent marker|Перманентный маркер
+eraser|e|c|1|📦|||Eraser|Ластик
+ruler|e|c|1|📦|||Ruler|Линейка
+sticky_notes|e|c|2|📦|||Sticky notes|Стикеры
+binder|e|c|4|📦|||Binder|Папка-регистратор
+folder|e|c|2|📦|||Folder|Папка
+lanyard|e|c|3|📦|||ID lanyard|Шнурок для бейджа
+name_badge|e|c|2|📦|||Name badge|Бейдж
+letter_opener|e|c|8|📦|||Letter opener|Нож для писем
+fountain_pen|e|u|120|📦|||Fountain pen|Перьевая ручка
+mech_pencil|e|c|3|📦|||Mechanical pencil|Механический карандаш
+planner|e|c|8|📦|||Planner|Ежедневник
+grad_tassel|e|c|5|📦|||Graduation tassel|Кисточка выпускника
+usb_hub|e|c|10|📦|||USB hub|USB-хаб
+hdmi_cable|e|c|6|📦|||HDMI cable|HDMI-кабель
+pistol_mag|g|c|30|📦|||Pistol magazine|Магазин пистолета
+ammo_box|r|u|45|📦||ammo|Ammo box|Коробка патронов
+shotgun_shells|g|u|35|📦|||Shotgun shells|Патроны для дробовика
+suppressor|g|r|600|📦|||Suppressor|Глушитель
+gun_cleaning_kit|g|u|40|📦|||Gun cleaning kit|Набор для чистки оружия
+holster|g|c|35|📦|||Holster|Кобура
+armor_plate|r|u|120|📦||plate|Armor plate|Бронепластина
+balaclava|g|c|10|📦|||Balaclava|Балаклава
+ski_mask|g|c|8|📦|||Ski mask|Лыжная маска
+sim_pack|g|c|15|📦|||Pack of burner SIMs|Пачка левых SIM-карт
+police_scanner|g|u|120|📦|||Police scanner|Полицейский сканер
+fake_id|g|u|150|📦|||Fake ID|Поддельное удостоверение
+counterfeit_cash|g|u|80|📦|||Counterfeit bills|Фальшивые купюры
+cash_stack|g|r|900|📦|||Rubber-banded cash|Пачка денег в резинке
+empty_baggies|g|c|3|📦|||Empty baggies|Пустые зип-пакетики
+oxy_pills|g|u|90|📦|||Oxy pills|Таблетки окси
+hash_brick|g|r|600|📦|||Hash brick|Плитка гашиша
+weed_vape|g|c|30|📦|||Weed vape cartridge|Картридж с ТГК
+rolling_papers|g|c|2|📦|||Rolling papers|Бумага для самокруток
+grinder|g|c|10|📦|||Herb grinder|Гриндер
+glass_pipe|g|c|8|📦|||Glass pipe|Стеклянная трубка
+jewelry_bag|g|r|700|📦|||Bag of stolen jewelry|Мешочек с краденым
+tattoo_gun|g|u|90|📦|||Tattoo machine|Тату-машинка
+debt_ledger|g|u|60|📦|||Loan shark ledger|Книжка ростовщика
+switchblade|g|c|30|📦|||Switchblade|Выкидной нож
+handcuffs|g|c|25|📦|||Handcuffs|Наручники
+pepper_spray|g|c|12|📦|||Pepper spray|Перцовый баллончик
+taser_cartridge|g|c|20|📦|||Taser cartridge|Картридж для тазера
+stolen_badge|g|r|400|📦|||Stolen police badge|Украденный полицейский жетон
+vin_plate|g|c|20|📦|||VIN plate|Табличка VIN
+chop_list|g|u|40|📦|||Chop shop list|Список заказов на угон
+safehouse_key|g|u|50|📦|||Safehouse key|Ключ от хаты
+drop_phone|g|u|70|📦|||Drop phone|Телефон для связи
+street_map_marked|g|c|10|📦|||Marked street map|Карта с пометками
+gang_photo|g|c|5|📦|||Crew photo|Фото банды
+racing_trophy|g|u|120|📦|||Street race trophy|Кубок уличных гонок
+nitrous_bottle|g|u|150|📦|||Nitrous bottle|Баллон закиси азота
+car_amp|g|u|110|📦|||Car amplifier|Автоусилитель
+subwoofer|g|u|130|📦|||Subwoofer|Сабвуфер
+grill_mold|g|c|20|📦|||Grill mold kit|Слепок для грилзов
+rap_notebook|g|c|4|📦|||Rhyme notebook|Тетрадь с текстами
+mixtape_cd|g|c|5|📦|||Mixtape CD|Микстейп на CD
+spray_nozzles|g|c|3|📦|||Spray can caps|Насадки для баллончиков
+lowrider_switch|g|u|90|📦|||Hydraulics switch box|Пульт гидравлики
+gold_teeth|g|u|180|📦|||Gold teeth|Золотые зубы
+cartel_cash|g|e|2500|📦|||Cartel cash bundle|Связка денег картеля
+gold_pistol_grip|g|r|450|📦|||Gold pistol grips|Золотые накладки на пистолет
+bulletproof_vest|g|u|160|📦|||Bulletproof vest|Бронежилет
+croissant|r|c|4|📦||snack|Croissant|Круассан
+muffin|r|c|4|📦||snack|Bean Machine muffin|Маффин Bean Machine
+cinnamon_roll|r|c|4|📦||snack|Cinnamon roll|Булочка с корицей
+cheeseburger|r|c|6|📦||eat@prop_cs_burger_01|Cheeseburger|Чизбургер
+chicken_wings|r|c|8|📦||eat|Chicken wings|Куриные крылышки
+fried_chicken|r|c|7|📦||eat|Fried chicken leg|Жареная куриная ножка
+bbq_ribs|r|u|14|📦||feast|BBQ ribs|Рёбрышки барбекю
+cheesesteak|r|c|9|📦||eat@prop_sandwich_01|Philly cheesesteak|Сэндвич чизстейк
+club_sandwich|r|c|7|📦||eat@prop_sandwich_01|Club sandwich|Клаб-сэндвич
+grilled_cheese|r|c|5|📦||eat@prop_sandwich_01|Grilled cheese|Горячий бутерброд с сыром
+chili_dog|r|c|5|📦||eat@prop_cs_hotdog_01|Chili dog|Хот-дог с чили
+corn_dog|r|c|4|📦||snack|Corn dog|Корн-дог
+nachos|r|c|6|📦||eat|Nachos|Начос
+quesadilla|r|c|6|📦||eat|Quesadilla|Кесадилья
+enchiladas|r|c|8|📦||eat|Enchiladas|Энчилады
+tamale|r|c|4|📦||eat|Tamale|Тамале
+fish_tacos|r|c|7|📦||eat|Fish tacos|Тако с рыбой
+elote|r|c|4|📦||snack|Elote|Элоте
+churros|r|c|4|📦||snack|Churros|Чуррос
+carne_asada|r|u|12|📦||feast|Carne asada plate|Тарелка карне асада
+ramen_bowl|r|c|9|📦||eat|Ramen bowl|Миска рамена
+pho|r|c|9|📦||eat|Pho|Фо
+pad_thai|r|c|8|📦||eat|Pad thai box|Пад-тай в коробке
+fried_rice|r|c|7|📦||eat|Fried rice box|Жареный рис в коробке
+dumplings|r|c|7|📦||eat|Dumplings|Дамплинги
+spring_rolls|r|c|5|📦||snack|Spring rolls|Спринг-роллы
+orange_chicken|r|c|8|📦||eat|Orange chicken box|Курица в апельсиновом соусе
+burrito_bowl|r|c|9|📦||eat|Burrito bowl|Боул буррито
+poke_bowl|r|c|10|📦||eat|Poke bowl|Поке
+caesar_salad|r|c|7|📦||eat|Caesar salad|Салат «Цезарь»
+fruit_cup|r|c|4|📦||snack|Fruit cup|Фруктовый стаканчик
+parfait|r|c|5|📦||snack|Yogurt parfait|Йогуртовый парфе
+pancakes|r|c|7|📦||eat|Pancake stack|Стопка панкейков
+waffle|r|c|5|📦||snack|Waffle|Вафля
+breakfast_burrito|r|c|6|📦||eat|Breakfast burrito|Утренний буррито
+bacon_eggs|r|c|8|📦||eat|Bacon and eggs|Яичница с беконом
+lox_bagel|r|c|7|📦||eat|Lox bagel|Бейгл с лососем
+clam_chowder|r|u|11|📦||feast|Clam chowder bread bowl|Клэм-чаудер в хлебе
+lobster_roll|r|u|18|📦||eat|Lobster roll|Лобстер-ролл
+fish_chips|r|c|9|📦||eat|Fish and chips|Фиш-энд-чипс
+mac_cheese|r|c|6|📦||eat|Mac and cheese|Макароны с сыром
+meatball_sub|r|c|8|📦||eat@prop_sandwich_01|Meatball sub|Саб с фрикадельками
+pizza_box|r|u|15|📦||feast|Whole pizza|Целая пицца
+calzone|r|c|8|📦||eat|Calzone|Кальцоне
+lasagna|r|c|9|📦||eat|Lasagna|Лазанья
+steak_dinner|r|r|30|📦||feast|Steak dinner|Стейк с гарниром
+apple_pie|r|c|5|📦||snack|Apple pie slice|Кусок яблочного пирога
+cheesecake|r|c|6|📦||snack|Cheesecake slice|Кусок чизкейка
+brownie|r|c|3|📦||snack|Chocolate brownie|Шоколадный брауни
+beef_jerky|r|c|4|📦||snack|Beef jerky|Вяленая говядина
+trail_mix|r|c|3|📦||snack|Trail mix|Ореховая смесь
+granola_bar|r|c|2|📦||snack|Granola bar|Злаковый батончик
+popcorn|r|c|4|📦||snack|Popcorn bucket|Ведёрко попкорна
+cotton_candy|r|c|3|📦||snack|Cotton candy|Сладкая вата
+smoothie|r|c|6|📦||drink|Smoothie|Смузи
+iced_coffee|r|c|5|📦||coffee|Iced coffee|Холодный кофе
+horchata|r|c|4|📦||drink|Horchata|Орчата
+agua_fresca|r|c|4|📦||drink|Agua fresca|Агуа фреска
+hot_chocolate|r|c|4|📦||coffee|Hot chocolate|Горячий шоколад
+tequila_shot|r|c|6|📦||booze|Tequila shot|Шот текилы
+margarita|r|u|10|📦||booze|Margarita|Маргарита
+rum_bottle|r|u|25|📦||booze|Bottle of rum|Бутылка рома
+sake|r|u|18|📦||booze|Sake|Саке
+laughing_gas|r|u|45|🎈|#E8A33D|gas|Laughing gas canister|Баллон веселящего газа
+# ---- 2026-12-13: рыбалка, охота, находки (GssiLife\Fishing.cs, Hunting.cs, Finds.cs, Fence.cs)
+fish_roach|e|c|20|🐟||eat|Roach|Плотва
+fish_perch|e|c|30|🐟||eat|Perch|Окунь
+fish_carp|e|c|45|🐟||eat|Carp|Карп
+fish_trout|e|u|65|🐟||eat|Trout|Форель
+fish_mackerel|e|c|80|🐟||eat|Mackerel|Скумбрия
+fish_salmon|e|r|320|🐟|||Salmon|Лосось
+fish_pike|e|r|450|🐟|||Pike|Щука
+fish_tuna|e|e|750|🐟|||Tuna|Тунец
+fish_sturgeon|e|e|1100|🐟|||Sturgeon|Осётр
+fish_marlin|e|l|1500|🐟|#2E4A5C||Marlin|Марлин
+junk_boot|e|c|2|🥾|||Old boot|Старый сапог
+junk_can|e|c|1|🥫|||Rusty can|Ржавая банка
+junk_bottle|e|c|1|🍾|||Empty bottle|Пустая бутылка
+junk_scrap|e|c|8|🔩|||Scrap metal|Металлолом
+meat_venison|e|c|45|🥩||eat|Venison|Оленина
+meat_boar|e|c|40|🥩||eat|Boar meat|Мясо кабана
+meat_puma|e|u|70|🥩||eat|Cougar meat|Мясо пумы
+meat_coyote|e|c|25|🥩||eat|Coyote meat|Мясо койота
+meat_rabbit|e|c|18|🥩||eat|Rabbit meat|Мясо кролика
+hide_deer|e|u|110|🟫|||Deer hide|Шкура оленя
+hide_boar|e|u|90|🟫|||Boar hide|Шкура кабана
+hide_puma|e|r|260|🟫|||Cougar pelt|Шкура пумы
+hide_coyote|e|u|70|🟫|||Coyote pelt|Шкура койота
+hide_rabbit|e|c|30|🟫|||Rabbit pelt|Шкурка кролика
+hide_torn|e|c|12|🟫|||Torn hide|Рваная шкура
+metal_detector|r|u|250|📡||detector|Metal detector|Металлоискатель
+scuba_gear|r|u|650|🤿|#1F4E79||Scuba gear|Акваланг
+coral_red|e|u|120|🪸|||Red coral|Красный коралл
+coral_blue|e|r|220|🪸|#1F3B6B||Blue coral|Голубой коралл
+sunken_crate|e|r|700|📦|#4A3423||Sunken contraband crate|Ящик контрабанды

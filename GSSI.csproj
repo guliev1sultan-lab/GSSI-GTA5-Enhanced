@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>GSSI</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <PathMap>$(MSBuildProjectDirectory)=GSSI</PathMap>
+    <Product>GSSI</Product>
+    <Company>GSSI</Company>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>11.0</LangVersion>
+    <GtaDir Condition="'$(GtaDir)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Grand Theft Auto V Enhanced</GtaDir>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <RootNamespace />
+  </PropertyGroup>
+  <!-- Built-in libraries: Lib -->
+  <PropertyGroup>
+    <DefineConstants>$(DefineConstants);SHVDN3;CLIENT</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Lib\GssiPhone\Properties\Resources.resx" LogicalName="GssiPhone.Properties.Resources.resources" />
+    <None Remove="Lib\**\*.md;Lib\**\*.txt;Lib\**\*.ini;Lib\**\LICENSE" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="items.txt" />
+    <None Remove="events.txt" />
+    <EmbeddedResource Include="items.txt" LogicalName="items.txt" />
+    <None Remove="GssiBizMod\GssiBiz.Defaults.businesses.json" />
+    <EmbeddedResource Include="GssiBizMod\GssiBiz.Defaults.businesses.json" LogicalName="GssiBiz.Defaults.businesses.json" />
+    <EmbeddedResource Include="events.txt" LogicalName="events.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Core" />
+    <Reference Include="ScriptHookVDotNet3">
+      <HintPath>$(GtaDir)\ScriptHookVDotNet3.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="System.Web.Extensions" />
+  </ItemGroup>
+</Project>

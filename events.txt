@@ -1,0 +1,485 @@
+﻿# Politics choice events for GSSI (embedded in the DLL, read by Gangs/PoliticsEvents.cs).
+#
+# @ | id | weight | conditions (space separated, all must hold)
+# T | title en | title ru
+# X | text en | text ru
+# O | option en | option ru | effects      (2-3 options; the LAST option is taken if nobody answers in time)
+#
+# Placeholders: {g} event gang, {g2} second gang, {l} {l2} their leaders, {d} one of your districts,
+#               {c} a councillor of yours, {cr} their seat, {p} a prisoner of {g} you hold.
+# Conditions: neighbor notneighbor strong weak gang:<id> ally peace nopeace truce tributepay council world
+#             prisoner g2 g2neighbor mydistricts:N auth:N noauth:N trait:<id> money:N res:N ophi:N oplo:N war
+# Effects:    res+N res-N (your gang)  gres+N ({g})  dist+N (district {d})  op+N op2+N opall+N opgg2+N
+#             auth+N loy+N loyall+N skill+N money+N  war (g attacks you)  war2 (g2 attacks g)  attack (you attack g)
+#             truce:MIN nap:MIN tribpay:N tribget:N trait:<id> newleader newleader2
+#             peff:<kind>:MIN[:value] (on you: fame medic cops debt cars)  geff:<kind>:MIN (on g: intel informant
+#             cars cops poison hook bribed cb)  prisoner freeprisoner cand fire hitmen
+#             need:res:N need:money:N (option disabled unless you have it)   ?60(effects)(effects) = 60% roll
+# No event may force an alliance on the player: alliances only come from the diplomacy screen.
+
+@ | brother_coup | 8 | nopeace
+T | A brother's ambition | Амбиции брата
+X | The younger brother of {l}, leader of {g}, meets you in secret. He wants your help to take his brother's place. | Младший брат {l}, главаря {g}, тайно встречается с вами. Он просит помочь ему занять место брата.
+O | Help him (hustle) | Помочь ему (схема) | need:res:15 res-15 ?55(newleader op+20 auth+3)(op-30 auth-3)
+O | Hand him over to his brother | Выдать его брату | op+30
+O | Send him away | Прогнать |
+
+@ | fighter_debt | 10 |
+T | Gambling debt | Карточный долг
+X | One of your fighters lost big to {g} at cards and can't pay. They want the money from you. | Один из ваших бойцов крупно проиграл {g} в карты и не может расплатиться. Они требуют деньги с вас.
+O | Pay the debt | Заплатить долг | need:res:8 res-8 op+10
+O | Refuse | Отказаться | op-15
+O | Settle it in the street | Решить на улице | ?50(op-10 auth+4)(res-5 auth-2)
+
+@ | cops_pressure | 10 | mydistricts:2
+T | Heat from the LSPD | Давление полиции
+X | LSPD patrols flood {d}. A sergeant hints that the problem could go away for a price. | Патрули LSPD наводнили {d}. Сержант намекает, что за плату проблема исчезнет.
+O | Pay him off | Откупиться | need:money:5000 money-5000 auth+1
+O | Pay in resources | Расплатиться ресурсами | need:res:10 res-10
+O | Ride it out | Переждать | peff:cops:30 dist-10
+
+@ | madrazo_supply | 8 | gang:madrazo
+T | An offer from the cartel | Предложение картеля
+X | {l} of {g} offers your gang a steady supply. Business is business, but cartels always collect. | {l} из {g} предлагает вашей банде постоянные поставки. Бизнес есть бизнес, но картель всегда берёт своё.
+O | Take the deal | Принять сделку | res+25 peff:debt:120:2 op+15
+O | Decline politely | Вежливо отказаться | op-10
+O | Tell them to get lost | Послать их | op-25 auth+3
+
+@ | succession | 8 |
+T | A leader on his deathbed | Главарь при смерти
+X | {l}, leader of {g}, is dying. Two lieutenants fight over who comes next, and both ask for your backing. | {l}, главарь {g}, при смерти. Два лейтенанта спорят, кто займёт его место, и оба просят вашей поддержки.
+O | Back the young one | Поддержать молодого | need:res:10 res-10 newleader trait:bold op+25
+O | Back the old hand | Поддержать старого | need:res:10 res-10 newleader trait:oldschool op+20
+O | Stay out of it | Не вмешиваться | newleader
+
+@ | defector | 10 |
+T | A defector | Перебежчик
+X | A fighter from {g} wants to switch sides. He says he knows how they work. | Боец {g} хочет перейти на вашу сторону. Говорит, что знает, как у них всё устроено.
+O | Take him in | Принять | ?70(geff:informant:60 cand)(op-15 geff:leak:30)
+O | Send him back to them | Вернуть его им | op+15
+O | Turn him away | Отказать |
+
+@ | warehouse_fire | 8 | mydistricts:2
+T | Fire at the stash | Пожар на складе
+X | Your stash in {d} went up in flames tonight. Somebody saw a car with {g} colours nearby. | Этой ночью сгорел ваш склад в {d}. Неподалёку видели машину в цветах {g}.
+O | Hunt down the culprit | Найти виновного | dist-10 ?60(op-10 auth+4 gres-10)(auth-2)
+O | Blame {g} openly | Открыто обвинить {g} | dist-10 op-20 geff:cb:60
+O | Write it off | Списать потери | dist-15
+
+@ | wedding | 8 | nopeace
+T | A wedding invitation | Приглашение на свадьбу
+X | The daughter of {l} is getting married. {g} sent your gang an invitation. | Дочь {l} выходит замуж. {g} прислали вашей банде приглашение.
+O | Go with a generous gift | Прийти с щедрым подарком | need:money:3000 money-3000 op+25
+O | Go empty-handed | Прийти без подарка | op+5
+O | Ignore it | Проигнорировать | op-15
+
+@ | funeral | 8 |
+T | A funeral | Похороны
+X | {g} bury one of their fighters at Hill Valley cemetery. Your people ask what to do. | {g} хоронят своего бойца на кладбище Хилл-Вэлли. Ваши люди спрашивают, что делать.
+O | Pay respects | Выразить уважение | op+15 auth+1
+O | Crash the funeral | Сорвать похороны | op-35 auth+3 opall-5
+O | Stay away | Держаться в стороне |
+
+@ | fight_tournament | 8 | res:10
+T | Street fight tournament | Уличный турнир
+X | An underground tournament in an old Elysian Island warehouse. {g} put up their best. Will you? | Подпольный турнир на старом складе на Элизиан-Айленд. {g} выставили лучшего бойца. А вы?
+O | Bet big (15) | Крупная ставка (15) | need:res:15 res-15 ?50(res+35 auth+4)(op+5)
+O | Small bet (5) | Малая ставка (5) | need:res:5 res-5 ?50(res+12 auth+1)()
+O | Skip it | Пропустить |
+
+@ | weazel_reporter | 8 |
+T | A Weazel News reporter | Журналист Weazel News
+X | A Weazel News reporter is digging into your gang and asking questions in {d}. | Журналист Weazel News копает под вашу банду и задаёт вопросы в {d}.
+O | Pay him to drop it | Подкупить | need:money:4000 money-4000
+O | Scare him off | Запугать | ?60(auth+2)(peff:cops:30 auth-2)
+O | Give an interview | Дать интервью | ?50(peff:fame:60 auth+3)(peff:cops:20)
+
+@ | councillor_raise | 10 | council
+T | {c} wants more | {c} хочет большего
+X | {c}, your {cr}, says the job is worth more than you pay. | {c}, ваш {cr}, говорит, что эта работа стоит больше, чем вы платите.
+O | Give the raise | Повысить долю | need:res:8 res-8 loy+20
+O | Promise later | Пообещать позже | loy-5
+O | Remind who's in charge | Напомнить, кто главный | ?50(loy+5 auth+1)(loy-20)
+
+@ | ally_rumour | 8 | ally g2
+T | Rumours of betrayal | Слухи о предательстве
+X | Word is your ally {g} has been meeting {g2} behind your back. | Говорят, ваш союзник {g} встречается с {g2} за вашей спиной.
+O | Check it with a spy | Проверить через шпиона | need:res:5 res-5 geff:intel:60 ?50(op-10)(op+5)
+O | Believe it and cool off | Поверить и охладеть | op-15
+O | Ignore the gossip | Не обращать внимания |
+
+@ | neutral_stash | 10 |
+T | A stash on no man's land | Тайник на ничьей земле
+X | Your people found a stash of cash and guns in a neutral block. It may be bait. | Ваши люди нашли тайник с деньгами и оружием в нейтральном квартале. Это может быть приманкой.
+O | Grab it | Забрать | ?65(res+15 money+2000)(hitmen)
+O | Leave it | Оставить |
+
+@ | bar_brawl | 10 | g2
+T | Bar brawl | Драка в баре
+X | {g} and {g2} fighters smashed up a bar in Vespucci. Both sides look to you. | Бойцы {g} и {g2} разнесли бар в Веспуччи. Обе стороны смотрят на вас.
+O | Side with {g} | Встать на сторону {g} | op+15 op2-15
+O | Side with {g2} | Встать на сторону {g2} | op-15 op2+15
+O | Let them sort it out | Пусть разбираются сами | opgg2-10
+
+@ | public_insult | 10 | nopeace
+T | A public insult | Публичное оскорбление
+X | {l} of {g} called your gang a bunch of clowns in front of half of Strawberry. | {l} из {g} при половине Строберри назвал вашу банду клоунами.
+O | Answer with force | Ответить силой | attack auth+4
+O | Swallow it | Проглотить | auth-4
+O | Answer in kind | Ответить тем же | op-10 auth+2
+
+@ | residents_help | 10 | mydistricts:1
+T | Residents ask for protection | Жители просят защиты
+X | People in {d} are tired of muggers. They ask your gang to keep the streets safe. | Жители {d} устали от грабителей и просят вашу банду навести порядок.
+O | Protect them | Защитить | need:res:5 res-5 auth+5 dist+5
+O | Ask them to pay | Взять плату | res+8 auth-1
+O | Not our problem | Не наша проблема | auth-2
+
+@ | fell_off_truck | 10 |
+T | It fell off a truck | Упало с грузовика
+X | A crate of rifles "fell off a truck" near the docks. {g} want it too. | Ящик винтовок «упал с грузовика» у доков. {g} тоже хотят его забрать.
+O | Buy it cheap | Купить подешёвке | need:money:6000 money-6000 res+15
+O | Tip off the cops | Сдать копам | geff:cops:30 op-10
+O | Take it by force | Отбить силой | ?60(res+20 op-15)(op-15 res-5)
+
+@ | bar_protection | 10 | mydistricts:1
+T | A bar wants a roof | Бар просит крышу
+X | A bar owner in {d} wants your protection and will pay every week. | Хозяин бара в {d} хочет вашей защиты и готов платить каждую неделю.
+O | Take him under your wing | Взять под крышу | peff:fame:90 ?25(peff:cops:30)()
+O | Decline | Отказаться |
+
+@ | teen_recruit | 10 |
+T | A kid wants in | Малец просится в банду
+X | A sixteen-year-old from {d} hangs around your people every day. He wants to join. | Шестнадцатилетний пацан из {d} каждый день крутится возле ваших. Он хочет в банду.
+O | Take him in | Принять | dist+5 ?20(peff:cops:20)()
+O | Send him back to school | Отправить обратно в школу | auth+2
+O | Ignore him | Не обращать внимания |
+
+@ | jail_time | 10 |
+T | A fighter in jail | Боец за решёткой
+X | One of your veterans got arrested and faces years in Bolingbroke. | Одного из ваших ветеранов арестовали, ему грозят годы в Болингброке.
+O | Hire a lawyer | Нанять адвоката | need:money:5000 money-5000 auth+2
+O | Pay the judge (resources) | Заплатить судье (ресурсы) | need:res:10 res-10
+O | Leave him | Оставить | auth-3 loyall-5
+
+@ | veteran_retires | 8 | council
+T | A veteran wants out | Ветеран хочет на покой
+X | {c}, your {cr}, says it's time to retire and leave the life. | {c}, ваш {cr}, говорит, что пора на покой и пора завязывать.
+O | Let them go with respect | Отпустить с уважением | fire auth+2 cand
+O | Talk them into staying | Уговорить остаться | need:res:6 res-6 loy+15
+O | Remind them nobody leaves | Напомнить, что из банды не уходят | ?50(loy-10)(fire auth-3)
+
+@ | armored_truck | 8 |
+T | An armoured truck tip | Наводка на инкассатора
+X | A guard at Gruppe Sechs sold you the route of a cash truck. Risky, but rich. | Охранник Gruppe Sechs продал вам маршрут инкассатора. Рискованно, но богато.
+O | Hit the truck | Взять инкассатора | ?50(res+20 money+8000)(peff:cops:40 res-5)
+O | Sell the tip to {g} | Продать наводку {g} | res+6 op+5
+O | Forget it | Забыть |
+
+@ | lost_trade | 8 | gang:lost
+T | A deal with the Lost | Сделка с байкерами
+X | {l} of the Lost MC offers guns in exchange for peace on the roads. | {l} из Lost MC предлагает оружие в обмен на спокойствие на дорогах.
+O | Agree to a truce | Согласиться на перемирие | truce:60 res+8 op+10
+O | Just buy the guns | Просто купить оружие | need:money:4000 money-4000 res+10
+O | Refuse | Отказаться | op-10
+
+@ | cult_toll | 8 | gang:cult
+T | Toll of the faithful | Плата за проход
+X | The Altruists demand a toll from every gang that crosses their hills. | Альтруисты требуют плату с каждой банды, что проходит через их холмы.
+O | Pay the toll | Заплатить | need:res:6 res-6 op+15
+O | Refuse | Отказаться | op-20 ?40(war)()
+
+@ | old_grudge | 10 | oplo:20
+T | Old scores | Старые счёты
+X | {g} still remember what your gang did years ago. The grudge is growing. | {g} до сих пор помнят, что ваша банда сделала много лет назад. Обида растёт.
+O | Apologise with a gift | Извиниться с подарком | need:res:8 res-8 op+20
+O | Let them remember | Пусть помнят | op-10 auth+1
+
+@ | street_race | 10 |
+T | Illegal street race | Нелегальные гонки
+X | {g} set up a street race through your turf with a fat pot. | {g} устроили гонку через вашу территорию с жирным призом.
+O | Bet on your driver | Поставить на своего гонщика | need:res:8 res-8 ?50(res+20 auth+2)(op+5)
+O | Shut it down | Разогнать | op-10 auth+2
+O | Let them race | Пусть гоняют | op+5
+
+@ | graffiti_war | 10 | neighbor
+T | Graffiti war | Граффити-война
+X | {g} tagged walls all along the border with {d}. Your people want to answer. | {g} разрисовали стены вдоль всей границы с {d}. Ваши люди хотят ответить.
+O | Paint over everything | Закрасить всё | op-5 auth+2
+O | Tag their turf back | Разрисовать их территорию | op-15 auth+3
+O | Leave it | Оставить как есть | auth-2
+
+@ | snitch_hunt | 8 |
+T | A rat in the gang | Крыса в банде
+X | The cops know too much about your business. Someone inside is talking. | Копы знают о ваших делах слишком много. Кто-то из своих сливает информацию.
+O | Run an investigation | Провести расследование | need:res:6 res-6 ?60(auth+4 loyall+5)(loyall-10)
+O | Make an example of a suspect | Наказать подозреваемого | auth+2 loyall-10
+O | Ignore it | Не обращать внимания | peff:cops:40
+
+@ | swap_offer | 8 | neighbor nopeace
+T | A swap offer | Предложение обмена
+X | {l} of {g} proposes peace on the border: no shooting for a while, and they pay for it. | {l} из {g} предлагает мир на границе: какое-то время без стрельбы, и они за это платят.
+O | Accept the pact | Принять пакт | nap:90 res+6
+O | Refuse | Отказаться | op-5
+
+@ | free_nurse | 8 |
+T | A nurse helps out | Медсестра помогает
+X | A nurse from Pillbox Hill patches up your fighters for free. She asks for nothing yet. | Медсестра из Пиллбокс-Хилл бесплатно латает ваших бойцов. Пока она ничего не просит.
+O | Support her clinic | Поддержать её клинику | need:money:3000 money-3000 peff:medic:120 auth+2
+O | Accept quietly | Тихо принимать помощь | peff:medic:45
+O | Send her away | Прогнать |
+
+@ | kkangpae_casino | 8 | gang:kkangpae
+T | A casino scheme | Схема с казино
+X | The Kkangpae offer you a cut of a rigged game at the Diamond. | Kkangpae предлагают вам долю в подставной игре в «Даймонде».
+O | Join in | Участвовать | need:res:10 res-10 ?65(res+25 op+10)(peff:cops:40 op-5)
+O | Decline | Отказаться | op-5
+
+@ | biker_passage | 8 |
+T | Riding through | Проезд через районы
+X | A {g} convoy asks to pass through your districts without trouble. | Колонна {g} просит проехать через ваши районы без проблем.
+O | Let them pass | Пропустить | op+15
+O | Charge a toll | Взять плату | res+6 op-5
+O | Block the road | Перекрыть дорогу | op-15 auth+2
+
+@ | councillor_car | 8 | council
+T | Stolen ride | Угнанная тачка
+X | Someone stole the car of {c}, your {cr}. The word is it was {g}. | Кто-то угнал машину {c}, вашего приближённого ({cr}). Говорят, это были {g}.
+O | Get it back by force | Вернуть силой | ?60(loy+10 auth+2 op-10)(loy-5 op-10)
+O | Buy {c} a new one | Купить {c} новую | need:money:6000 money-6000 loy+15
+O | Forget about it | Забыть | loy-10
+
+@ | party_on_turf | 10 | mydistricts:1
+T | A party on your turf | Вечеринка на вашей земле
+X | {g} threw a huge party in {d}. The music can be heard three blocks away. | {g} устроили огромную вечеринку в {d}. Музыку слышно за три квартала.
+O | Break it up | Разогнать | op-15 auth+3
+O | Join the party | Присоединиться | op+15 auth-1
+O | Charge them for it | Взять с них плату | ?50(res+6)(op-10)
+
+@ | fighter_mugged | 10 |
+T | One of yours got robbed | Ограбили вашего бойца
+X | Somebody from {g} robbed one of your fighters on the street, in broad daylight. | Кто-то из {g} среди бела дня ограбил вашего бойца прямо на улице.
+O | Take revenge | Отомстить | op-15 gres-6 auth+3
+O | Spread a rumour about them | Пустить слух о них | op-5 op2-5
+O | Let it go | Спустить | auth-3
+
+@ | supplier_prices | 10 |
+T | Supplier ups the price | Поставщик поднял цены
+X | Your product supplier doubled the price. He says it's the market. | Ваш поставщик товара поднял цену вдвое. Говорит, таков рынок.
+O | Find another supplier | Найти другого | ?60(res+4)(res-6)
+O | Pay the new price | Согласиться | res-6
+O | Lean on him | Надавить на него | ?50(auth+2)(peff:cops:30)
+
+@ | informant_sale | 10 | g2
+T | An informant sells plans | Информатор продаёт планы
+X | A small-time hustler claims to know the plans of {g2} and wants to sell them. | Мелкий барыга утверждает, что знает планы {g2}, и хочет их продать.
+O | Buy the info | Купить информацию | need:money:2500 money-2500 ?80(geff:intel:60)()
+O | Sell him to {g2} | Сдать его {g2} | op2+15
+O | Not interested | Не интересно |
+
+@ | missing_son | 8 |
+T | A missing son | Пропал сын
+X | An old couple from {d} begs your gang to find their missing son. He was last seen near {g} turf. | Пожилая пара из {d} умоляет вашу банду найти их пропавшего сына. Последний раз его видели у территории {g}.
+O | Look for him | Искать | need:res:4 res-4 ?60(auth+6 dist+4)(auth+1)
+O | Ask {g} about it | Спросить у {g} | ?50(op+5 auth+3)(op-5)
+O | Refuse | Отказать | auth-3
+
+@ | rival_corner | 10 | mydistricts:1
+T | A rival corner | Чужая точка
+X | {g} opened a corner selling product right in {d}. | {g} открыли точку с товаром прямо в {d}.
+O | Close it by force | Закрыть силой | op-20 auth+4 dist+4
+O | Take a cut | Взять долю | peff:fame:60 op+5 auth-2
+O | Ignore it | Игнорировать | dist-8 auth-3
+
+@ | ally_defense | 10 | ally
+T | Your ally needs help | Союзник просит помощи
+X | {g}, your ally, is under pressure and asks for help holding their streets. | {g}, ваш союзник, под давлением и просит помочь удержать свои улицы.
+O | Send resources | Отправить ресурсы | need:res:10 res-10 gres+10 op+20
+O | Send words of support | Поддержать словами | op+3
+O | Refuse | Отказать | op-20
+
+@ | truce_extension | 10 | truce
+T | The truce is running out | Перемирие истекает
+X | The truce with {g} ends soon. {l} is ready to talk about extending it. | Перемирие с {g} скоро закончится. {l} готов обсудить продление.
+O | Extend it (resources) | Продлить (ресурсы) | need:res:8 res-8 truce:60 op+5
+O | Let it end | Пусть закончится |
+
+@ | wounded_enemy | 10 | nopeace
+T | A wounded enemy | Раненый враг
+X | A wounded {g} fighter is bleeding out on a sidewalk in {d}. | Раненый боец {g} истекает кровью на тротуаре в {d}.
+O | Get him help | Помочь ему | op+20 auth+1
+O | Take him prisoner | Взять в плен | prisoner op-15
+O | Finish him | Добить | op-30 ?40(war)()
+
+@ | unicorn_party | 8 | money:2000
+T | A party at the Vanilla Unicorn | Вечеринка в «Ванилла Юникорн»
+X | The leaders of several gangs are meeting at the Vanilla Unicorn. {l} of {g} saved you a seat. | Главари нескольких банд собираются в «Ванилла Юникорн». {l} из {g} оставил вам место.
+O | Go and talk business | Пойти и поговорить о делах | money-2000 op+15 op2+10 geff:intel:30
+O | Go and listen to gossip | Пойти и послушать слухи | money-2000 geff:intel:60
+O | Skip it | Пропустить | op-5
+
+@ | stuck_cargo | 10 |
+T | Stranded cargo | Застрявший груз
+X | Your shipment is stuck on neutral land. {g} already know where it is. | Ваш груз застрял на нейтральной земле. {g} уже знают, где он.
+O | Go get it | Забрать | ?60(res+10)(op-5 res-5)
+O | Write it off | Списать | res-5
+
+@ | paranoid_leader | 8 | nopeace
+T | Shots fired at {l} | Покушение на {l}
+X | Someone tried to kill {l} of {g}. He survived, but now trusts no one. | Кто-то пытался убить {l} из {g}. Он выжил, но теперь никому не доверяет.
+O | Offer him sympathy | Выразить сочувствие | trait:paranoid op+10
+O | Let him think it was {g2} | Пусть думает, что это {g2} | trait:paranoid opgg2-25
+O | Stay quiet | Промолчать | trait:paranoid op-5
+
+@ | split_gang | 8 | g2
+T | A split inside {g} | Раскол в {g}
+X | {g} split into two camps. One side is ready to work with you if you help them win. | {g} раскололись на два лагеря. Одна сторона готова работать с вами, если вы поможете ей победить.
+O | Back the rebels | Поддержать мятежников | need:res:12 res-12 ?55(newleader op+25)(op-25)
+O | Back {l} | Поддержать {l} | op+15
+O | Watch from afar | Наблюдать со стороны | ?50(gres-10)()
+
+@ | councillor_seen | 8 | council
+T | Seen with the enemy | Замечен с врагом
+X | Your people saw {c}, your {cr}, drinking with fighters of {g}. | Ваши люди видели, как {c}, ваш приближённый ({cr}), выпивал с бойцами {g}.
+O | Question them | Допросить | ?60(loy+5 auth+1)(loy-15)
+O | Trust them | Доверять | ?70()(geff:leak:60)
+O | Throw them out | Выгнать | fire auth+1 loyall-5
+
+@ | memorial_day | 8 | res:10
+T | Day of the fallen | День памяти павших
+X | The gang wants to honour the fighters who died for your streets. | Банда хочет почтить память бойцов, павших за ваши улицы.
+O | Hold a big memorial | Устроить большой вечер памяти | need:res:10 res-10 loyall+15 auth+5
+O | A quiet gathering | Тихо собраться | loyall+5 auth+1
+O | No time for that | Не до этого | loyall-10
+
+@ | desert_treasure | 6 | world
+T | Treasure in the desert | Клад в пустыне
+X | An old prospector swears a cartel buried money in the Grand Senora desert. | Старый старатель клянётся, что картель зарыл деньги в пустыне Гранд-Сенора.
+O | Send an expedition | Отправить экспедицию | need:res:6 res-6 ?45(res+25 money+10000)(res-4)
+O | Laugh it off | Посмеяться |
+
+@ | border_tags | 10 | neighbor nopeace
+T | Marking the border | Метят границу
+X | {g} fighters hang around your border with {d}, showing their colours. | Бойцы {g} крутятся у вашей границы с {d} и демонстрируют свои цвета.
+O | Push them back | Оттеснить | op-10 auth+3
+O | Ignore them | Игнорировать | auth-2
+O | Talk to {l} | Поговорить с {l} | ?50(op+10)(op-5)
+
+@ | fashion_trend | 6 | auth:20
+T | Your gang is in fashion | Ваша банда в моде
+X | Kids all over Los Santos wear your colours. Music videos, posts, merch. | Подростки по всему Лос-Сантосу носят ваши цвета: клипы, посты, мерч.
+O | Make money on it | Заработать на этом | peff:fame:120 peff:cops:30
+O | Keep a low profile | Не высовываться | auth+2
+
+@ | tribute_demand | 10 | strong neighbor nopeace
+T | {g} want a cut | {g} требуют долю
+X | {l} sent a message: your gang pays every week, or {g} comes to collect. | {l} передал: ваша банда платит каждую неделю, или {g} придут сами.
+O | Pay them a cut | Отстёгивать им | tribpay:2 op+10
+O | Refuse | Отказаться | op-15 ?50(war)()
+
+@ | truce_offer | 10 | war nopeace
+T | {g} want peace | {g} хотят мира
+X | {l} of {g} is tired of the bloodshed and offers a truce. | {l} из {g} устал от крови и предлагает перемирие.
+O | Accept the truce | Принять перемирие | truce:60 op+10
+O | Demand they pay for it | Потребовать за это плату | ?50(truce:60 res+10)(op-10)
+O | Refuse | Отказаться | op-10 auth+2
+
+@ | prisoner_exchange | 10 | prisoner
+T | A prisoner of {g} | Пленник {g}
+X | You still hold {p} from {g}. {l} wants him back. | У вас всё ещё сидит {p} из {g}. {l} хочет его вернуть.
+O | Ask for a ransom | Потребовать выкуп | freeprisoner res+10 gres-10 op+5
+O | Let him go | Отпустить | freeprisoner op+20 auth+1
+O | Keep him | Оставить у себя | op-10
+
+@ | weak_vassal_offer | 8 | weak oplo:0
+T | A cry for protection | Просьба о защите
+X | {g} are losing ground and ask for your protection. They will pay you a cut. | {g} теряют позиции и просят крыши. Они готовы отстёгивать долю.
+O | Take their cut | Брать с них долю | tribget:2 auth+3
+O | Refuse | Отказать | op-10
+
+@ | drunk_leader | 8 | trait:drunk
+T | {l} on a bender | {l} в запое
+X | {l} of {g} has been drunk for three days. His districts are poorly guarded. | {l} из {g} пьёт уже третий день. Его районы почти без охраны.
+O | Hit them now | Ударить сейчас | attack auth+2
+O | Rob their stash | Обчистить их тайник | ?60(gres-10 res+10)(op-15)
+O | Not our business | Не наше дело |
+
+@ | greedy_offer | 8 | trait:greedy
+T | Everyone has a price | У всех есть цена
+X | {l} of {g} lets you know that for a fee he would look the other way on your business. | {l} из {g} даёт понять, что за плату он закроет глаза на ваши дела.
+O | Pay him | Заплатить | need:res:10 res-10 op+20 nap:60
+O | Refuse | Отказаться | op-5
+
+@ | snitch_list_found | 6 |
+T | A list of snitches | Список стукачей
+X | Your people got hold of an LSPD list of informants. Some names are from {g}. | Ваши люди достали список информаторов LSPD. Там есть имена из {g}.
+O | Give it to {g} | Передать {g} | op+20
+O | Use it against them | Использовать против них | geff:hook:90 op-5
+O | Burn it | Сжечь | auth+1
+
+@ | hitmen_rumour | 8 | oplo:30
+T | A price on your head | Цена за вашу голову
+X | The street says {g} put a price on your head. | На улице говорят, что {g} назначили цену за вашу голову.
+O | Get ready | Подготовиться | hitmen
+O | Send a message to {l} | Передать послание {l} | ?50(op+10)(hitmen)
+
+
+# ---- GSSI 12.12.2026: ИИ-мафии и мелкие банды при владельце-мафии/Доне (код: GSSI.Gangs\AiMafia.cs) ----
+# Новые условия: aimafia (банда {g} — ИИ-мафия), mymafia (владелец — мафия или Дон), smallgang (у {g} до 5 районов, не мафия).
+# Новые эффекты: ally (союз — только по выбору игрока), liege ({g} — ваш вассал), split (обмен пограничными районами).
+
+@ | aimafia_truce | 6 | aimafia nopeace
+T | A Family sends word | Семья шлёт весточку
+X | Don {l} of {g} sends an envoy: "There is room for everyone. Let's not spill blood over a few blocks." | Дон {l} из {g} присылает посредника: «Всем хватит места. Не будем лить кровь из-за пары кварталов».
+O | Accept a truce for an hour | Принять перемирие на час | truce:60 op+10
+O | Offer a non-aggression pact | Предложить пакт о ненападении | ?60(nap:180 op+15)(op-10)
+O | Say nothing | Промолчать | ?30(war op-15)(op-5)
+
+@ | aimafia_split | 5 | aimafia neighbor nopeace mydistricts:3
+T | Drawing the line | Черта между Семьями
+X | Don {l} of {g} proposes a deal: "Our borders are a mess. Swap a couple of blocks and we leave each other alone." | Дон {l} из {g} предлагает договориться: «Наши границы — каша. Обменяемся кварталами и не будем лезть друг к другу».
+O | Agree to the split (peace for 3 hours) | Согласиться на раздел (мир на 3 часа) | split nap:180 op+15
+O | Ask for an alliance instead | Попросить союз вместо этого | ?40(ally op+20)(op-10)
+O | Turn it down | Отклонить | op-10
+
+@ | aimafia_threat | 6 | aimafia strong neighbor nopeace
+T | A black envelope | Чёрный конверт
+X | Men of Don {l} leave a black envelope at your door: "Pay for peace — or we come for {d}." | Люди Дона {l} из {g} оставляют чёрный конверт: «Заплатите за мир — или мы придём за {d}».
+O | Pay the tribute | Платить дань | need:res:8 tribpay:4 op+10
+O | Bargain: less tribute and a truce | Торговаться: дань меньше и перемирие | ?50(tribpay:2 truce:90 op+5)(war op-10)
+O | Refuse | Отказать | war op-10
+
+@ | aimafia_alliance | 4 | aimafia mymafia nopeace ophi:-20
+T | Two Dons at one table | Два дона за одним столом
+X | Don {l} of {g} invites you to a meeting of the Families: "Two Families of our strength should not be enemies. Let's rule together." | Дон {l} из {g} зовёт вас на встречу Семей: «Две Семьи нашей силы не должны враждовать. Давайте править вместе».
+O | Make an alliance | Заключить союз | ally op+20 auth+3
+O | Agree to a long truce | Согласиться на долгое перемирие | truce:240 op+10
+O | Decline | Отказаться | op-10
+
+@ | small_protect | 7 | mymafia smallgang nopeace
+T | Under the Family's wing | Под крылом Семьи
+X | {l}, leader of {g}, asks for your protection: "We are squeezed from all sides. We will pay and we will be loyal." | {l}, главарь {g}, просит взять его банду под защиту: «Нас прижали со всех сторон. Мы будем платить и будем верны».
+O | Take them under protection (tribute) | Взять под защиту (дань) | tribget:3 op+25 auth+2
+O | Make them your vassals | Принять как вассалов | liege op+15 auth+3
+O | Send them away | Прогнать | op-10
+
+@ | small_ally | 4 | mymafia smallgang nopeace
+T | A small gang offers an alliance | Малая банда предлагает союз
+X | {l} of {g}: "We are few, but we know every alley. An alliance with you would be an honour." | {l} из {g}: «Нас мало, зато мы знаем каждый переулок. Союз с вами — честь для нас».
+O | Accept the alliance | Принять союз | ally op+20 auth+2
+O | Ask for tribute instead | Попросить дань взамен | ?60(tribget:2 op+5)(op-10)
+O | Refuse | Отказать | op-5
+
+@ | small_work | 7 | mymafia smallgang
+T | A job for the Family | Работа для Семьи
+X | {l} of {g} offers a deal: his people will do dirty work for you around {d} for a share. | {l} из {g} предлагает сделку: его люди сделают грязную работу в {d}, а вы дадите долю.
+O | Hire them for a small price | Нанять за небольшую цену | need:res:6 res-6 dist+15 op+10 peff:fame:40
+O | Take a cut of their business | Взять долю с их дел | res+10 op-5
+O | Decline | Отказаться |
+
+@ | small_tribute | 6 | mymafia smallgang nopeace
+T | Respects to the Don | Уважение дону
+X | {l} of {g} comes to pay respects without being asked: "Take this, so we stay on good terms." | {l} из {g} приходит засвидетельствовать уважение без напоминаний: «Возьмите это, чтобы мы остались в добрых отношениях».
+O | Accept the gift | Принять подарок | res+8 op+15
+O | Refuse the gift, keep the friendship | Отказаться от подарка, но сохранить дружбу | op+25 auth+1
+O | Ignore | Проигнорировать | op-3

@@ -1,0 +1,1001 @@
+[
+    {
+        "Id": "strawberry_247",
+        "Name": "Супермаркет 24/7 — Строберри",
+        "Category": "Retail",
+        "Position": {
+            "X": 25.7,
+            "Y": -1347.3,
+            "Z": 29.49
+        },
+        "PurchaseInteractionPoint": {
+            "X": 30.21,
+            "Y": -1349.77,
+            "Z": 29.49
+        },
+        "PurchasePrice": 180000,
+        "BaseDailyIncome": 1650,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "ineseno_road_247",
+        "Name": "Супермаркет 24/7 — Инесено-роуд",
+        "Category": "Retail",
+        "Position": {
+            "X": -3038.71,
+            "Y": 585.9,
+            "Z": 7.9
+        },
+        "PurchaseInteractionPoint": {
+            "X": -3038.58,
+            "Y": 590.83,
+            "Z": 7.9
+        },
+        "PurchasePrice": 125000,
+        "BaseDailyIncome": 1000,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "chumash_247",
+        "Name": "Супермаркет 24/7 — Чумаш",
+        "Category": "Retail",
+        "Position": {
+            "X": -3241.47,
+            "Y": 1001.14,
+            "Z": 12.83
+        },
+        "PurchaseInteractionPoint": {
+            "X": -3239.47,
+            "Y": 1005.7,
+            "Z": 12.83
+        },
+        "PurchasePrice": 160000,
+        "BaseDailyIncome": 1300,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "paleto_highway_247",
+        "Name": "Супермаркет 24/7 — шоссе Палето",
+        "Category": "Retail",
+        "Position": {
+            "X": 1728.66,
+            "Y": 6414.16,
+            "Z": 35.03
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1732.15,
+            "Y": 6410.5,
+            "Z": 35.03
+        },
+        "PurchasePrice": 135000,
+        "BaseDailyIncome": 1100,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "sandy_shores_247",
+        "Name": "Супермаркет 24/7 — Сэнди-Шорс",
+        "Category": "Retail",
+        "Position": {
+            "X": 1961.48,
+            "Y": 3739.96,
+            "Z": 32.34
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1966.25,
+            "Y": 3740.99,
+            "Z": 32.34
+        },
+        "PurchasePrice": 105000,
+        "BaseDailyIncome": 900,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "harmony_247",
+        "Name": "Супермаркет 24/7 — Хармони",
+        "Category": "Retail",
+        "Position": {
+            "X": 547.79,
+            "Y": 2671.79,
+            "Z": 42.15
+        },
+        "PurchaseInteractionPoint": {
+            "X": 542.99,
+            "Y": 2672.84,
+            "Z": 42.15
+        },
+        "PurchasePrice": 120000,
+        "BaseDailyIncome": 1000,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "grand_senora_247",
+        "Name": "Супермаркет 24/7 — пустыня Гранд-Сеньора",
+        "Category": "Retail",
+        "Position": {
+            "X": 2679.25,
+            "Y": 3280.12,
+            "Z": 55.24
+        },
+        "PurchaseInteractionPoint": {
+            "X": 2682.89,
+            "Y": 3283.45,
+            "Z": 55.24
+        },
+        "PurchasePrice": 115000,
+        "BaseDailyIncome": 900,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tataviam_247",
+        "Name": "Супермаркет 24/7 — горы Татавиам",
+        "Category": "Retail",
+        "Position": {
+            "X": 2557.94,
+            "Y": 382.05,
+            "Z": 108.62
+        },
+        "PurchaseInteractionPoint": {
+            "X": 2559.72,
+            "Y": 386.58,
+            "Z": 108.62
+        },
+        "PurchasePrice": 240000,
+        "BaseDailyIncome": 2050,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "mirror_park_247",
+        "Name": "Супермаркет 24/7 — Миррор-Парк",
+        "Category": "Retail",
+        "Position": {
+            "X": 373.55,
+            "Y": 325.56,
+            "Z": 103.56
+        },
+        "PurchaseInteractionPoint": {
+            "X": 377.65,
+            "Y": 322.78,
+            "Z": 103.56
+        },
+        "PurchasePrice": 350000,
+        "BaseDailyIncome": 2650,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "davis_ltd",
+        "Name": "Заправка LTD — Дэвис",
+        "Category": "Retail",
+        "Position": {
+            "X": -47.02,
+            "Y": -1758.23,
+            "Z": 29.42
+        },
+        "PurchaseInteractionPoint": {
+            "X": -54.16,
+            "Y": -1756.21,
+            "Z": 29.42
+        },
+        "PurchasePrice": 220000,
+        "BaseDailyIncome": 1900,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "little_seoul_ltd",
+        "Name": "Заправка LTD — Маленький Сеул",
+        "Category": "Retail",
+        "Position": {
+            "X": -706.06,
+            "Y": -913.97,
+            "Z": 19.22
+        },
+        "PurchaseInteractionPoint": {
+            "X": -712.95,
+            "Y": -917.07,
+            "Z": 19.22
+        },
+        "PurchasePrice": 410000,
+        "BaseDailyIncome": 3000,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "richman_glen_ltd",
+        "Name": "Заправка LTD — Ричман-Глен",
+        "Category": "Retail",
+        "Position": {
+            "X": -1820.02,
+            "Y": 794.03,
+            "Z": 138.09
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1822.8,
+            "Y": 787.07,
+            "Z": 138.09
+        },
+        "PurchasePrice": 520000,
+        "BaseDailyIncome": 3700,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "mirror_park_ltd",
+        "Name": "Заправка LTD — бульвар Миррор-Парк",
+        "Category": "Retail",
+        "Position": {
+            "X": 1164.71,
+            "Y": -322.94,
+            "Z": 69.21
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1158.62,
+            "Y": -327.32,
+            "Z": 69.21
+        },
+        "PurchasePrice": 390000,
+        "BaseDailyIncome": 2900,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "grapeseed_ltd",
+        "Name": "Заправка LTD — Грейпсид",
+        "Category": "Retail",
+        "Position": {
+            "X": 1697.87,
+            "Y": 4922.96,
+            "Z": 42.06
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1699.13,
+            "Y": 4930.46,
+            "Z": 42.06
+        },
+        "PurchasePrice": 165000,
+        "BaseDailyIncome": 1400,
+        "BlipSprite": 52,
+        "BlipColor": 0
+    },
+    {
+        "Id": "vespucci_robs_liquor",
+        "Name": "Алкомаркет Роба — каналы Веспуччи",
+        "Category": "Retail",
+        "Position": {
+            "X": -1221.58,
+            "Y": -908.15,
+            "Z": 12.33
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1227.8,
+            "Y": -902.27,
+            "Z": 12.33
+        },
+        "InteriorManagementPoint": {
+            "X": -1224.3,
+            "Y": -906.2,
+            "Z": 12.33
+        },
+        "PurchasePrice": 190000,
+        "BaseDailyIncome": 1550,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "morningwood_robs_liquor",
+        "Name": "Алкомаркет Роба — Морнингвуд",
+        "Category": "Retail",
+        "Position": {
+            "X": -1486.59,
+            "Y": -377.68,
+            "Z": 40.16
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1491.07,
+            "Y": -384.91,
+            "Z": 40.16
+        },
+        "InteriorManagementPoint": {
+            "X": -1487.9,
+            "Y": -381.2,
+            "Z": 40.16
+        },
+        "PurchasePrice": 285000,
+        "BaseDailyIncome": 2100,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "banham_canyon_robs_liquor",
+        "Name": "Алкомаркет Роба — каньон Бэнхэм",
+        "Category": "Retail",
+        "Position": {
+            "X": -2966.39,
+            "Y": 391.42,
+            "Z": 15.04
+        },
+        "PurchaseInteractionPoint": {
+            "X": -2974.77,
+            "Y": 389.92,
+            "Z": 15.04
+        },
+        "InteriorManagementPoint": {
+            "X": -2969.4,
+            "Y": 389.6,
+            "Z": 15.04
+        },
+        "PurchasePrice": 145000,
+        "BaseDailyIncome": 1200,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "harmony_robs_liquor",
+        "Name": "Алкомаркет Роба — Хармони",
+        "Category": "Retail",
+        "Position": {
+            "X": 1165.17,
+            "Y": 2710.88,
+            "Z": 38.16
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1167.46,
+            "Y": 2702.55,
+            "Z": 38.16
+        },
+        "InteriorManagementPoint": {
+            "X": 1169.2,
+            "Y": 2707.0,
+            "Z": 38.16
+        },
+        "PurchasePrice": 130000,
+        "BaseDailyIncome": 1100,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "el_rancho_robs_liquor",
+        "Name": "Алкомаркет Роба — бульвар Эль-Ранчо",
+        "Category": "Retail",
+        "Position": {
+            "X": 1134.2,
+            "Y": -982.91,
+            "Z": 46.42
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1142.2,
+            "Y": -979.88,
+            "Z": 46.42
+        },
+        "InteriorManagementPoint": {
+            "X": 1137.8,
+            "Y": -984.5,
+            "Z": 46.42
+        },
+        "PurchasePrice": 175000,
+        "BaseDailyIncome": 1500,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "sandy_shores_ace_liquor",
+        "Name": "Алкомаркет «Эйс» — Сэнди-Шорс",
+        "Category": "Retail",
+        "Position": {
+            "X": 1392.56,
+            "Y": 3604.68,
+            "Z": 34.98
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1394.55,
+            "Y": 3598.71,
+            "Z": 34.98
+        },
+        "InteriorManagementPoint": {
+            "X": 1395.3,
+            "Y": 3603.4,
+            "Z": 34.98
+        },
+        "PurchasePrice": 95000,
+        "BaseDailyIncome": 800,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "grand_senora_youtool",
+        "Name": "Стройматериалы «Ю-Тул» — пустыня Гранд-Сеньора",
+        "Category": "Retail",
+        "Position": {
+            "X": 2748.0,
+            "Y": 3473.0,
+            "Z": 55.67
+        },
+        "PurchaseInteractionPoint": {
+            "X": 2747.7,
+            "Y": 3469.6,
+            "Z": 55.67
+        },
+        "PurchasePrice": 650000,
+        "BaseDailyIncome": 4750,
+        "BlipSprite": 402,
+        "BlipColor": 0
+    },
+    {
+        "Id": "burton_lsc",
+        "Name": "Автосервис «Лос-Сантос Кастомс» — Бёртон",
+        "Category": "Automotive",
+        "Position": {
+            "X": -337.38,
+            "Y": -136.92,
+            "Z": 39.01
+        },
+        "PurchaseInteractionPoint": {
+            "X": -357.2,
+            "Y": -135.0,
+            "Z": 39.01
+        },
+        "PurchasePrice": 950000,
+        "BaseDailyIncome": 6950,
+        "BlipSprite": 72,
+        "BlipColor": 0
+    },
+    {
+        "Id": "la_mesa_lsc",
+        "Name": "Автосервис «Лос-Сантос Кастомс» — Ла-Меса",
+        "Category": "Automotive",
+        "Position": {
+            "X": 731.69,
+            "Y": -1088.84,
+            "Z": 22.73
+        },
+        "PurchaseInteractionPoint": {
+            "X": 721.8,
+            "Y": -1088.83,
+            "Z": 22.73
+        },
+        "PurchasePrice": 720000,
+        "BaseDailyIncome": 5300,
+        "BlipSprite": 72,
+        "BlipColor": 0
+    },
+    {
+        "Id": "lsia_lsc",
+        "Name": "Автосервис «Лос-Сантос Кастомс» — аэропорт",
+        "Category": "Automotive",
+        "Position": {
+            "X": -1155.54,
+            "Y": -2007.18,
+            "Z": 13.18
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1144.9,
+            "Y": -1990.3,
+            "Z": 13.18
+        },
+        "PurchasePrice": 680000,
+        "BaseDailyIncome": 5000,
+        "BlipSprite": 72,
+        "BlipColor": 0
+    },
+    {
+        "Id": "harmony_lsc",
+        "Name": "Автосервис «Лос-Сантос Кастомс» — Хармони",
+        "Category": "Automotive",
+        "Position": {
+            "X": 1174.76,
+            "Y": 2640.03,
+            "Z": 37.75
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1187.2,
+            "Y": 2646.2,
+            "Z": 37.75
+        },
+        "PurchasePrice": 349000,
+        "BaseDailyIncome": 229,
+        "BlipSprite": 72,
+        "BlipColor": 0
+    },
+    {
+        "Id": "paleto_beekers",
+        "Name": "Гараж Бикера — Палето-Бэй",
+        "Category": "Automotive",
+        "Position": {
+            "X": 110.83,
+            "Y": 6626.3,
+            "Z": 31.79
+        },
+        "PurchaseInteractionPoint": {
+            "X": 104.2,
+            "Y": 6613.7,
+            "Z": 31.79
+        },
+        "PurchasePrice": 460000,
+        "BaseDailyIncome": 3350,
+        "BlipSprite": 72,
+        "BlipColor": 0
+    },
+    {
+        "Id": "rockford_bob_mullet",
+        "Name": "Салон красоты Боба Маллета — Рокфорд-Хиллз",
+        "Category": "Services",
+        "Position": {
+            "X": -823.07,
+            "Y": -183.9,
+            "Z": 37.57
+        },
+        "PurchaseInteractionPoint": {
+            "X": -822.74,
+            "Y": -188.99,
+            "Z": 37.57
+        },
+        "PurchasePrice": 420000,
+        "BaseDailyIncome": 3100,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "davis_beachcombover",
+        "Name": "Парикмахерская «Бичкомбовер» — Дэвис",
+        "Category": "Services",
+        "Position": {
+            "X": 134.61,
+            "Y": -1708.0,
+            "Z": 29.28
+        },
+        "PurchaseInteractionPoint": {
+            "X": 131.86,
+            "Y": -1712.02,
+            "Z": 29.28
+        },
+        "PurchasePrice": 115000,
+        "BaseDailyIncome": 950,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "mirror_park_herr_kutz",
+        "Name": "Парикмахерская «Херр Кутц» — Миррор-Парк",
+        "Category": "Services",
+        "Position": {
+            "X": 1211.41,
+            "Y": -470.7,
+            "Z": 66.2
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1206.67,
+            "Y": -469.81,
+            "Z": 66.2
+        },
+        "PurchasePrice": 210000,
+        "BaseDailyIncome": 1750,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "vespucci_beachcombover",
+        "Name": "Парикмахерская «Бичкомбовер» — Веспуччи",
+        "Category": "Services",
+        "Position": {
+            "X": -1284.08,
+            "Y": -1115.47,
+            "Z": 6.99
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1289.1,
+            "Y": -1115.83,
+            "Z": 6.99
+        },
+        "PurchasePrice": 230000,
+        "BaseDailyIncome": 1900,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "sandy_shores_barber",
+        "Name": "Парикмахерская О'Ши — Сэнди-Шорс",
+        "Category": "Services",
+        "Position": {
+            "X": 1930.83,
+            "Y": 3728.22,
+            "Z": 32.84
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1933.65,
+            "Y": 3724.13,
+            "Z": 32.84
+        },
+        "PurchasePrice": 85000,
+        "BaseDailyIncome": 700,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "paleto_barber",
+        "Name": "Парикмахерская «Херр Кутц» — Палето-Бэй",
+        "Category": "Services",
+        "Position": {
+            "X": -277.91,
+            "Y": 6230.48,
+            "Z": 31.69
+        },
+        "PurchaseInteractionPoint": {
+            "X": -281.75,
+            "Y": 6233.56,
+            "Z": 31.69
+        },
+        "PurchasePrice": 95000,
+        "BaseDailyIncome": 800,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "hawick_herr_kutz",
+        "Name": "Парикмахерская «Херр Кутц» — Хоуик",
+        "Category": "Services",
+        "Position": {
+            "X": -30.75,
+            "Y": -151.69,
+            "Z": 57.07
+        },
+        "PurchaseInteractionPoint": {
+            "X": -29.57,
+            "Y": -146.96,
+            "Z": 57.07
+        },
+        "PurchasePrice": 310000,
+        "BaseDailyIncome": 2250,
+        "BlipSprite": 71,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tattoo_el_burro",
+        "Name": "Тату-салон «Яма» — Эль-Бурро-Хайтс",
+        "Category": "Services",
+        "Position": {
+            "X": 1324.09,
+            "Y": -1652.65,
+            "Z": 52.28
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1320.31,
+            "Y": -1649.88,
+            "Z": 52.28
+        },
+        "PurchasePrice": 145000,
+        "BaseDailyIncome": 1200,
+        "BlipSprite": 75,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tattoo_vinewood",
+        "Name": "Тату-салон «Пламя» — центр Вайнвуда",
+        "Category": "Services",
+        "Position": {
+            "X": 322.14,
+            "Y": 181.93,
+            "Z": 103.59
+        },
+        "PurchaseInteractionPoint": {
+            "X": 321.69,
+            "Y": 177.11,
+            "Z": 103.59
+        },
+        "PurchasePrice": 360000,
+        "BaseDailyIncome": 2650,
+        "BlipSprite": 75,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tattoo_vespucci",
+        "Name": "Тату-салон «Веспуччинк» — пляж Веспуччи",
+        "Category": "Services",
+        "Position": {
+            "X": -1152.93,
+            "Y": -1426.12,
+            "Z": 4.95
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1156.41,
+            "Y": -1423.21,
+            "Z": 4.95
+        },
+        "PurchasePrice": 270000,
+        "BaseDailyIncome": 1950,
+        "BlipSprite": 75,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tattoo_chumash",
+        "Name": "Тату-салон «Инк Инк» — Чумаш",
+        "Category": "Services",
+        "Position": {
+            "X": -3171.24,
+            "Y": 1075.52,
+            "Z": 20.83
+        },
+        "PurchaseInteractionPoint": {
+            "X": -3166.57,
+            "Y": 1074.64,
+            "Z": 20.83
+        },
+        "PurchasePrice": 185000,
+        "BaseDailyIncome": 1500,
+        "BlipSprite": 75,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tattoo_sandy_shores",
+        "Name": "Тату-салон «Яма» — Сэнди-Шорс",
+        "Category": "Services",
+        "Position": {
+            "X": 1864.33,
+            "Y": 3747.86,
+            "Z": 33.03
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1858.74,
+            "Y": 3750.29,
+            "Z": 33.03
+        },
+        "PurchasePrice": 105000,
+        "BaseDailyIncome": 850,
+        "BlipSprite": 75,
+        "BlipColor": 0
+    },
+    {
+        "Id": "tattoo_paleto",
+        "Name": "Тату-салон «Инк Инк» — Палето-Бэй",
+        "Category": "Services",
+        "Position": {
+            "X": -294.02,
+            "Y": 6199.74,
+            "Z": 31.49
+        },
+        "PurchaseInteractionPoint": {
+            "X": -287.95,
+            "Y": 6198.95,
+            "Z": 31.49
+        },
+        "PurchasePrice": 115000,
+        "BaseDailyIncome": 950,
+        "BlipSprite": 75,
+        "BlipColor": 0
+    },
+    {
+        "Id": "el_burro_scrapyard",
+        "Name": "Разборка Роджерса — Эль-Бурро-Хайтс",
+        "Category": "Industrial",
+        "Position": {
+            "X": 1524.33,
+            "Y": -2108.27,
+            "Z": 75.72
+        },
+        "PurchaseInteractionPoint": {
+            "X": 1524.33,
+            "Y": -2108.27,
+            "Z": 75.72
+        },
+        "PurchasePrice": 275000,
+        "BaseDailyIncome": 714,
+        "BlipSprite": 318,
+        "BlipColor": 0
+    },
+    {
+        "Id": "vespucci_smoke_on_water",
+        "Name": "Магазин «Смок он зе Вотер» — пляж Веспуччи",
+        "Category": "Premium",
+        "Position": {
+            "X": -1172.2,
+            "Y": -1577.43,
+            "Z": 4.38
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1172.2,
+            "Y": -1577.43,
+            "Z": 4.38
+        },
+        "PurchasePrice": 204000,
+        "BaseDailyIncome": 1329,
+        "BlipSprite": 140,
+        "BlipColor": 0
+    },
+    {
+        "Id": "east_vinewood_downtown_cab",
+        "Name": "Такси «Даунтаун Кэб» — Восточный Вайнвуд",
+        "Category": "Services",
+        "Position": {
+            "X": 898.37,
+            "Y": -177.08,
+            "Z": 73.68
+        },
+        "PurchaseInteractionPoint": {
+            "X": 898.37,
+            "Y": -177.08,
+            "Z": 73.68
+        },
+        "PurchasePrice": 750000,
+        "BaseDailyIncome": 5550,
+        "BlipSprite": 198,
+        "BlipColor": 0
+    },
+    {
+        "Id": "richman_golf_club",
+        "Name": "Гольф-клуб Лос-Сантоса — Ричман",
+        "Category": "Premium",
+        "Position": {
+            "X": -1339.49,
+            "Y": -21.19,
+            "Z": 51.35
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1339.49,
+            "Y": -21.19,
+            "Z": 51.35
+        },
+        "PurchasePrice": 150000000,
+        "BaseDailyIncome": 37786,
+        "BlipSprite": 109,
+        "BlipColor": 0
+    },
+    {
+        "Id": "downtown_vinewood_doppler",
+        "Name": "Кинотеатр «Доплер» — центр Вайнвуда",
+        "Category": "Entertainment",
+        "Position": {
+            "X": 336.21,
+            "Y": 172.43,
+            "Z": 103.21
+        },
+        "PurchaseInteractionPoint": {
+            "X": 336.21,
+            "Y": 172.43,
+            "Z": 103.21
+        },
+        "PurchasePrice": 10000000,
+        "BaseDailyIncome": 18886,
+        "BlipSprite": 135,
+        "BlipColor": 0
+    },
+    {
+        "Id": "textile_city_ten_cent",
+        "Name": "Кинотеатр «Десять центов» — Текстайл-Сити",
+        "Category": "Entertainment",
+        "Position": {
+            "X": 394.55,
+            "Y": -703.38,
+            "Z": 29.27
+        },
+        "PurchaseInteractionPoint": {
+            "X": 394.55,
+            "Y": -703.38,
+            "Z": 29.27
+        },
+        "PurchasePrice": 20000000,
+        "BaseDailyIncome": 37714,
+        "BlipSprite": 135,
+        "BlipColor": 0
+    },
+    {
+        "Id": "morningwood_tivoli",
+        "Name": "Кинотеатр «Тиволи» — Морнингвуд",
+        "Category": "Entertainment",
+        "Position": {
+            "X": -1413.18,
+            "Y": -206.06,
+            "Z": 47.29
+        },
+        "PurchaseInteractionPoint": {
+            "X": -1413.18,
+            "Y": -206.06,
+            "Z": 47.29
+        },
+        "PurchasePrice": 30000000,
+        "BaseDailyIncome": 20329,
+        "BlipSprite": 135,
+        "BlipColor": 0
+    },
+    {
+        "Id": "west_vinewood_tequila",
+        "Name": "Бар «Текилала» — Западный Вайнвуд",
+        "Category": "Entertainment",
+        "Position": {
+            "X": -560.38,
+            "Y": 274.55,
+            "Z": 83.02
+        },
+        "PurchaseInteractionPoint": {
+            "X": -560.45,
+            "Y": 279.7,
+            "Z": 83.02
+        },
+        "PurchasePrice": 2000000,
+        "BaseDailyIncome": 2357,
+        "BlipSprite": 121,
+        "BlipColor": 0
+    },
+    {
+        "Id": "paleto_hen_house",
+        "Name": "Бар «Курятник» — Палето-Бэй",
+        "Category": "Food & Hospitality",
+        "Position": {
+            "X": -296.72,
+            "Y": 6259.73,
+            "Z": 31.49
+        },
+        "PurchaseInteractionPoint": {
+            "X": -296.72,
+            "Y": 6259.73,
+            "Z": 31.49
+        },
+        "PurchasePrice": 80000,
+        "BaseDailyIncome": 131,
+        "BlipSprite": 121,
+        "BlipColor": 0
+    },
+    {
+        "Id": "north_chumash_hookies",
+        "Name": "Ресторан «Хукис» — Северный Чумаш",
+        "Category": "Food & Hospitality",
+        "Position": {
+            "X": -2201.4,
+            "Y": 4291.0,
+            "Z": 48.32
+        },
+        "PurchaseInteractionPoint": {
+            "X": -2201.4,
+            "Y": 4291.0,
+            "Z": 48.32
+        },
+        "PurchasePrice": 600000,
+        "BaseDailyIncome": 671,
+        "BlipSprite": 93,
+        "BlipColor": 0
+    },
+    {
+        "Id": "strawberry_vanilla_unicorn",
+        "Name": "Клуб «Ванильный единорог» — Строберри",
+        "Category": "Entertainment",
+        "Position": {
+            "X": 128.88,
+            "Y": -1298.88,
+            "Z": 29.23
+        },
+        "PurchaseInteractionPoint": {
+            "X": 126.3,
+            "Y": -1300.8,
+            "Z": 29.23
+        },
+        "PurchasePrice": 3000000,
+        "BaseDailyIncome": 19600,
+        "BlipSprite": 121,
+        "BlipColor": 0
+    },
+    {
+        "Id": "la_puerta_taxi_depot",
+        "Name": "Таксопарк «Порт» — Ла-Пуэрта",
+        "Category": "Services",
+        "Position": {
+            "X": -430.0,
+            "Y": -2170.0,
+            "Z": 9.7
+        },
+        "PurchaseInteractionPoint": {
+            "X": -422.53,
+            "Y": -2165.25,
+            "Z": 10.77
+        },
+        "PurchasePrice": 750000,
+        "BaseDailyIncome": 5550,
+        "BlipSprite": 198,
+        "BlipColor": 0
+    }
+]
