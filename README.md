@@ -1,3 +1,5 @@
+![GTA 5 Business Mod by GSSI, for Enhanced](docs/cover.png)
+
 # GSSI: a business empire mod for GTA 5 Enhanced
 
 Single player only. Made for **GTA 5 Enhanced**; it does not run on the Legacy version.
